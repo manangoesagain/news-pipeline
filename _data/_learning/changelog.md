@@ -1,0 +1,38 @@
+# Learning changelog (newest first)
+
+- 2026-12-10 15:23 experiment exp-20261210-ca5f started on cards prompts for 20% of calls
+- 2026-12-10 15:23 meta: settings kept (shrinkage_k 8, lookback_days 60); walk-forward Brier 0.256 on 211 calls, best grid point 0.251
+- 2026-12-10 15:23 experiment exp-20261119-b0d0 inconclusive: variant 64% (n=22) vs control 44% (n=108)
+- 2026-12-09 08:49 Updated lessons based on new graded calls, refining confidence and instrument-specific hit rates. [lessons updated]
+- 2026-12-07 09:20 Updated lessons based on new graded predictions. [lessons updated; 1 playbook(s) written]
+- 2026-12-06 09:01 Updated confidence and instrument hit rates based on new graded calls. [lessons updated; 1 playbook(s) written]
+- 2026-12-05 12:33 Updated Gold hit rate to 68.8% based on new data. [lessons updated]
+- 2026-12-03 08:57 meta: settings kept (shrinkage_k 8, lookback_days 60); walk-forward Brier 0.253 on 201 calls, best grid point 0.249
+- 2026-12-03 08:57 Updated lessons based on new graded calls, refining confidence and instrument-specific hit rates. [lessons updated; 1 playbook(s) written]
+- 2026-11-30 18:46 Updated lessons based on new graded calls. [lessons updated; 1 playbook(s) written]
+- 2026-11-28 09:38 Added new lessons for WTI Crude, Nasdaq, Nifty 50, USD/INR, USD/CAD, US Dollar Index, and Gold based on recent predictions. [lessons updated]
+- 2026-11-27 09:28 Updated lessons based on new scorecard data. [lessons updated; 1 playbook(s) written]
+- 2026-11-25 15:16 Updated lessons based on new scorecard data. [lessons updated; 1 playbook(s) written]
+- 2026-11-24 11:34 meta: settings kept (shrinkage_k 8, lookback_days 60); walk-forward Brier 0.251 on 154 calls, best grid point 0.250
+- 2026-11-23 16:46 Updated lessons based on new graded predictions. [lessons updated; 1 playbook(s) written]
+- 2026-11-22 15:00 Updated lessons based on new graded predictions. [lessons rejected by validation]
+- 2026-11-20 09:28 Updated lessons based on new scorecard data. [lessons updated; 1 playbook(s) written]
+- 2026-11-19 12:47 experiment exp-20261119-b0d0 started on cards prompts for 20% of calls
+- 2026-11-19 12:47 Updated lessons based on new graded calls, reflecting updated hit rates for various categories. [lessons updated; 1 playbook(s) written]
+- 2026-11-19 12:47 experiment exp-20261029-34a1 inconclusive: variant 67% (n=12) vs control 50% (n=175)
+- 2026-11-18 13:28 Updated lessons based on new graded calls. [lessons updated; 1 playbook(s) written]
+- 2026-11-17 13:49 meta: settings kept (shrinkage_k 8, lookback_days 60); walk-forward Brier 0.248 on 101 calls, best grid point 0.248
+- 2026-11-17 13:49 Updated lessons based on new graded calls. [lessons updated; 1 playbook(s) written]
+- 2026-11-16 12:34 Updated lessons based on new graded calls. [lessons updated]
+- 2026-11-13 13:12 Updated confidence and instrument hit rates based on new graded calls. [lessons updated]
+- 2026-11-11 11:42 Updated lessons based on new graded predictions. [lessons updated]
+- 2026-11-10 10:52 Updated confidence levels based on new graded calls. [lessons updated]
+- 2026-11-09 12:53 Updated lessons based on new graded predictions. [lessons updated]
+- 2026-11-08 11:25 learning pass [lessons updated]
+- 2026-11-07 09:27 Updated lessons based on new graded calls. [lessons updated]
+- 2026-11-05 08:35 Updated lessons based on new graded calls. [lessons updated]
+- 2026-11-03 11:40 Updated lessons based on new graded calls. [lessons updated]
+- 2026-11-02 13:54 Updated lessons based on new graded calls, refining confidence and kind-based hit rates. [lessons updated]
+- 2026-11-01 08:55 Updated lessons based on new graded calls. [lessons updated]
+- 2026-10-30 12:18 Added lessons and playbooks based on recent graded calls, focusing on semiconductor rally impacts and confidence levels. [lessons updated]
+- 2026-10-29 18:05 experiment exp-20261029-34a1 started on cards prompts for 20% of calls
