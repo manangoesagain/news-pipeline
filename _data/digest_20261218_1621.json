@@ -1,0 +1,3489 @@
+{
+  "timestamp": "20261218_1621",
+  "datetime": "2026-12-18T16:21:45.176658-05:00",
+  "ranked_by": "gemini-2.5-flash-lite",
+  "breaking": [],
+  "domains": {
+    "AI & ML": [
+      {
+        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+        "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+        "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC",
+          "FF News"
+        ],
+        "published": "2026-12-18T14:54:20-05:00",
+        "domain": "AI & ML",
+        "region": "US",
+        "score": 9.9,
+        "why": "AI-driven inflation may necessitate higher interest rates from the Fed."
+      },
+      {
+        "title": "Google launches Gemini Helium AI model that can cut coding costs",
+        "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+        "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC",
+          "Arageek",
+          "SQ Magazine",
+          "9to5Google"
+        ],
+        "published": "2026-12-18T15:07:18-05:00",
+        "domain": "AI & ML",
+        "region": "Global",
+        "score": 8.7,
+        "why": "Google's new AI model promises significant cost reductions in coding."
+      },
+      {
+        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+        "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+        "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T15:27:28-05:00",
+        "domain": "AI & ML",
+        "region": "US",
+        "score": 8.6,
+        "why": "Micron reassures on AI buildout, but market skepticism persists."
+      },
+      {
+        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+        "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T13:25:00-05:00",
+        "domain": "AI & ML",
+        "region": "US",
+        "score": 8.6,
+        "why": "Micron's $100 billion AI bet aims to revive New York's Rust Belt."
+      },
+      {
+        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+        "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+        "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+        "source": "TechCrunch",
+        "sources": [
+          "TechCrunch"
+        ],
+        "published": "2026-12-18T15:48:26-05:00",
+        "domain": "AI & ML",
+        "region": "Global",
+        "score": 7.8,
+        "why": "Wall Street bets on Anthropic's acceleration despite safety concerns."
+      }
+    ],
+    "Technology & Semiconductors": [
+      {
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
+        "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T14:58:58-05:00",
+        "domain": "Technology & Semiconductors",
+        "region": "US",
+        "score": 9.6,
+        "why": "Microsoft accelerates post-quantum crypto readiness due to NSA warning."
+      },
+      {
+        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+        "summary": "The Commerce Department has faced criticism over diversion of Nvidia advance chips to China.",
+        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC",
+          "South China Morning Post"
+        ],
+        "published": "2026-12-18T13:52:37-05:00",
+        "domain": "Technology & Semiconductors",
+        "region": "US",
+        "score": 8.9,
+        "why": "US Commerce blacklists entities over Nvidia chip smuggling concerns."
+      },
+      {
+        "title": "Nvidia's quarterly report arrived late, and it came with big warnings for investors",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQM0pRODJMWXZ4cGtMS0ROMjFSR0xDbGlmZjE5MzVfc2Fac3poUFVydzVTZ1AtcGZHNmh0NUFadkFTYzc3bXFlVEJ6ZGtwcTRiRzlqQ1lsc3lqRENMdjh6cWVPRU1BS282dGNqVmszeXB0TnZ0UEF5NVFXRkYtaVNjZFk3Z3A5UQ?oc=5",
+        "source": "Mashable",
+        "sources": [
+          "Mashable"
+        ],
+        "published": "2026-12-18T15:18:51-05:00",
+        "domain": "Technology & Semiconductors",
+        "region": "US",
+        "score": 8.6,
+        "why": "Nvidia's quarterly report includes significant warnings for investors."
+      },
+      {
+        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
+        "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T14:25:48-05:00",
+        "domain": "Technology & Semiconductors",
+        "region": "US",
+        "score": 7.6,
+        "why": "Amazon partners with Zipline to enhance drone delivery capabilities."
+      },
+      {
+        "title": "What Is Going on With NVIDIA Stock on Friday?",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMW01WjRDNDVQZms5NUF0UjN4UFowWVJiV0lpeHEtVDMxNm9QTENaanV6NWd4cERXb1Y3SW9td3IzQ0trNjVoV0JCamY5TnN0MS1UU3NfSFVKbWVKWlJHOEZoZVhUTUdHdFJrSVQwRThacnlqUTctMFBMX0V1RUdwX09OQXNiNERkaFdkUU4tRHEyd3diRGVBeVRJdXgtUQ?oc=5",
+        "source": "Benzinga",
+        "sources": [
+          "Benzinga"
+        ],
+        "published": "2026-12-18T13:21:24-05:00",
+        "domain": "Technology & Semiconductors",
+        "region": "US",
+        "score": 7.6,
+        "why": "Analysis of NVIDIA stock performance and market movements."
+      }
+    ],
+    "Finance & Banking": [
+      {
+        "title": "PNB fraud case: Mumbai court declares Mehul Choksi a fugitive economic offender",
+        "summary": "Mehul Choksi has been in custody in Belgium since April 2025, following his arrest on India’s extradition request",
+        "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-court-declares-mehul-choksi-fugitive-economic-offender/article71830144.ece",
+        "source": "The Hindu Business",
+        "sources": [
+          "The Hindu Business",
+          "Live Law"
+        ],
+        "published": "2026-12-18T12:31:57-05:00",
+        "domain": "Finance & Banking",
+        "region": "India",
+        "score": 9.1,
+        "why": ""
+      },
+      {
+        "title": "PSU bank stocks rally up to 3.5% on reports of proposed FDI limit hike to 49%",
+        "summary": "Punjab National Bank was the biggest gainer, rising 2.2%, followed by Canara Bank (2%), Bank of Baroda (1.8%) and State Bank of India (1.1%)",
+        "link": "https://www.thehindu.com/business/psu-bank-stocks-rally-up-to-35-on-reports-of-proposed-fdi-limit-hike-to-49/article71830486.ece",
+        "source": "The Hindu Business",
+        "sources": [
+          "The Hindu Business",
+          "Mint Markets"
+        ],
+        "published": "2026-12-18T04:26:31-05:00",
+        "domain": "Finance & Banking",
+        "region": "India",
+        "score": 9.1,
+        "why": ""
+      },
+      {
+        "title": "Rupee falls 8 paise to close at 92.35 against U.S. dollar",
+        "summary": "According to forex traders, signals of a more hawkish U.S. Fed kept the dollar firm and pressured Asian peers, yet dip-buying and year-end rebalancing flows cushioned the slide",
+        "link": "https://www.thehindu.com/business/markets/rupee-falls-8-paise-to-close-at-9235-against-us-dollar/article71830800.ece",
+        "source": "The Hindu Business",
+        "sources": [
+          "The Hindu Business",
+          "Economic Times Markets"
+        ],
+        "published": "2026-12-18T06:05:49-05:00",
+        "domain": "Finance & Banking",
+        "region": "India",
+        "score": 8.1,
+        "why": "Indian Rupee falls against US dollar amid hawkish Fed signals."
+      },
+      {
+        "title": "What would it take for the Bank of Canada to cut rates again?",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1lVaS0zOXVEM2dQYTNSemJWY1N5dzNoRV96QmVYUVZzcmZQOVVnVUxXTlJqSkFjamJic1laRUxONFJrcXh2S00yMDdoTkEzMnhwMUx2R3doT2RIdE52aXdqanJkT0J3aG1CcEc5Y19ZRnBWWUNUeERLSmhBNEo3UkhtTXFWTzhmNjB3MXhVaTFlaTU2cUYzMHJvTVBqbTBxN2V2c3RvS2pUTGxn?oc=5",
+        "source": "Canadian Mortgage Trends",
+        "sources": [
+          "Canadian Mortgage Trends"
+        ],
+        "published": "2026-12-18T16:09:48-05:00",
+        "domain": "Finance & Banking",
+        "region": "Canada",
+        "score": 7.5,
+        "why": "Conditions for Bank of Canada interest rate cuts are being analyzed."
+      },
+      {
+        "title": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
+        "summary": "The European Commission, the main executive arm of the EU, launched a sweeping investigation into the platform in 2024",
+        "link": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
+        "source": "The Hindu Business",
+        "sources": [
+          "The Hindu Business",
+          "GSMArena.com"
+        ],
+        "published": "2026-12-18T03:25:12-05:00",
+        "domain": "Finance & Banking",
+        "region": "Global",
+        "score": 7.1,
+        "why": "EU imposes record fine on TikTok for 'addictive design'."
+      }
+    ],
+    "Stock Markets & Trading": [
+      {
+        "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+        "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+        "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T14:31:31-05:00",
+        "domain": "Stock Markets & Trading",
+        "region": "US",
+        "score": 8.6,
+        "why": ""
+      },
+      {
+        "title": "US stocks rally a 3rd straight day as companies keep reporting fatter profits",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVE51d2NHeHg3Q0lKM0pkdGd0eHBnXzZ0SDlxQi1LMk9nLUVrMVZKUll0OURHNTlRRl96dElNck01WHhYRGY2eHMyV0F5LTVhY0pqem9DTUFwRzRLckZhamgzSldrNEU2TTNTQ3ItNXpfRGpOR21mcVFNMk9uRmJIUjRHWjNiYUp5dDkxZUx1ajJfQlBoVUE?oc=5",
+        "source": "AP News",
+        "sources": [
+          "AP News"
+        ],
+        "published": "2026-12-18T13:54:00-05:00",
+        "domain": "Stock Markets & Trading",
+        "region": "US",
+        "score": 8.6,
+        "why": "US stocks rally for third day on strong corporate profit reports."
+      },
+      {
+        "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+        "summary": "The yen remained close to a four-month low as investors waited for the Bank of Japan’s policy announcement, with an expected rate increase drawing attention to future guidance. The dollar index extended its gains to an…",
+        "link": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
+        "source": "Economic Times Markets",
+        "sources": [
+          "Economic Times Markets",
+          "Reuters"
+        ],
+        "published": "2026-12-18T07:19:02-05:00",
+        "domain": "Stock Markets & Trading",
+        "region": "Global",
+        "score": 8.1,
+        "why": "Yen weakens as markets anticipate Bank of Japan rate hike."
+      },
+      {
+        "title": "Markets end higher on buying in PSU banks, healthcare stocks, FII inflows",
+        "summary": "Recovering from early losses, the 30-share BSE Sensex advanced 67.85 points, or 0.08% to settle at 83,654.40. During the day, it climbed 400.75 points, or 0.47%, to 83,987.30",
+        "link": "https://www.thehindu.com/business/markets/markets-end-higher-on-buying-in-psu-banks-healthcare-stocks-fii-inflows/article71830847.ece",
+        "source": "The Hindu Business",
+        "sources": [
+          "The Hindu Business",
+          "Deccan Herald"
+        ],
+        "published": "2026-12-18T06:56:14-05:00",
+        "domain": "Stock Markets & Trading",
+        "region": "India",
+        "score": 8.1,
+        "why": "Indian markets close higher driven by PSU banks and FII inflows."
+      },
+      {
+        "title": "Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblVoTnFtemZDLU5MczhaQV9kd3dsUGRhYnFGZlhoV0VST05DZmdTSFdCemxYNUppa0YzZnJKcFMxbkNweW05d3Jlc25NYlpBMmlrTURpNkc1U2RvU3RqSzFvNlpjdEg4SDVRNUNuQm5pa19Db1ZIX2FHWDcxbDBsS1JsUDROMlJzLW1Lamc2cEtYVXlJVEEzWENRRFg0WnowcEtqMXlnT1Zfd1h3dy1XUUp2bUMwSEpJOGhJWDdCd1UzQWg4YWlaQmQxNDFMQW90UjBlNTdSSUpQenByR0VsN2VRWdIB6AFBVV95cUxPbU9HZ1NpUzZmbFFBd1NLbGNQb21wNjY0Q2lLcHNaQ1I4TDllNk14S1E1QjlyTTZTV0RaWVNQcm4zV0NVdGtSNkNoZ09yYXVjNnJCMXN3ZnU0OEt1X19LTmRzMUZSNDgtU0RiNXlYWld1aU5jWkloSW1nbTd4dDNXU25PNl9NcnAxNUs0cVpMb3piSDBiM29ZWXcyaDZvY2FWeVBsQXZZVFhxOTBGUlBYNTBMbmtud0JIdkdncWdKSnZrRXRRV2RiU3ZEc1pTQTN3b09Sdk4tanpmRnh0WDJCYUJpX21nZVZi?oc=5",
+        "source": "ETV Bharat",
+        "sources": [
+          "ETV Bharat",
+          "Business Standard"
+        ],
+        "published": "2026-12-18T06:52:02-05:00",
+        "domain": "Stock Markets & Trading",
+        "region": "India",
+        "score": 8.1,
+        "why": "Positive outlook for Indian markets in 2027 with Sensex at 1 Lakh."
+      }
+    ],
+    "Geopolitics & Diplomacy": [
+      {
+        "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+        "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
+        "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC World",
+        "sources": [
+          "BBC World"
+        ],
+        "published": "2026-12-18T14:09:26-05:00",
+        "domain": "Geopolitics & Diplomacy",
+        "region": "Canada",
+        "score": 9.5,
+        "why": ""
+      },
+      {
+        "title": "US farm bill passes Senate, heads to Trump for signature",
+        "summary": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
+        "link": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss",
+        "source": "Al Jazeera",
+        "sources": [
+          "Al Jazeera",
+          "AP News"
+        ],
+        "published": "2026-12-18T13:09:00-05:00",
+        "domain": "Geopolitics & Diplomacy",
+        "region": "US",
+        "score": 8.9,
+        "why": ""
+      },
+      {
+        "title": "36-hour India-Mauritius joint operation on the Indian Ocean ends with ₹1,050 crore drug bust | India News",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQRkVyVkEycTBuQXNOMDFMQVlYMzA4b3A1cDY0SHVxME85OEhVS2hKeHZlVW9ZaVpjQV9UcmEwekNVZzIxeDBHQzRNaHRvcTB4SDBxUFpSOUhVbTBhN3pVa2JIa2NDUmlWcElPS0NJSXFBYjNuOWxDV28zdEtHYzJtY3o1eElyUzh0Q1pYYk5MYmgxVXU0dkZGWkRxRlhKbk9XWXlZQlgyeGdON21pVHpJN3BMMjBWS2JMeUhuYnhYYkpWUi0zN3ViOTJZdlR4ak9DOE1CS010OW1Ka0Ria1hRYzNjbjVFR2Vm0gHuAUFVX3lxTE5uX0EyT0JEYmRYWEZVaFo4MUVSTGJidEhOWHBsU1pFelhRYndUbWRBRTlfdkdGdEhtNU96ZmlZcVQ5U3k4cktmR3RvTExxRklhQm5faFJ1dEgzYUhUQmRUd2o1NmNaS2lsbktENGN6TlpvY0d3aVpWa3g3aFNjbkRscUdzYXBuSTc5eHdHaEpfNkIxelRzYlJuaVQxNklPam1wUkttaHpwdG5UVk1jZWV1VEV2SmNXbFM4U3gtZUZHQ29QbDRVSWRYWURzb2t5TnBFWDNpcE1yYTE3bTRiV25DNXZUdzNISmlKZGRzU1E?oc=5",
+        "source": "Hindustan Times",
+        "sources": [
+          "Hindustan Times"
+        ],
+        "published": "2026-12-18T15:11:37-05:00",
+        "domain": "Geopolitics & Diplomacy",
+        "region": "India",
+        "score": 8.8,
+        "why": "India-Mauritius joint operation yields massive drug bust worth ₹1,050 crore."
+      },
+      {
+        "title": "PM returns from 4-nation tour; says U.S., EU, Canada trade deals will ‘open up numerous opportunities’",
+        "summary": "The three trade agreements, currently at different stages of formalisation, were signed between December 12 and 16",
+        "link": "https://www.thehindu.com/news/national/pm-returns-from-4-nation-tour-says-us-eu-canada-trade-deals-will-open-up-numerous-opportunities/article71831918.ece",
+        "source": "The Hindu",
+        "sources": [
+          "The Hindu"
+        ],
+        "published": "2026-12-18T13:28:14-05:00",
+        "domain": "Geopolitics & Diplomacy",
+        "region": "India",
+        "score": 8.8,
+        "why": "PM Modi expects US, EU, Canada trade deals to open opportunities."
+      },
+      {
+        "title": "Supreme Court to rule today on random police stops in landmark Quebec case",
+        "summary": "The Supreme Court of Canada will decide Friday morning whether to uphold a Quebec court ruling that invalidated random police stops — a case that could reshape policing across the country.",
+        "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805",
+        "source": "CBC",
+        "sources": [
+          "CBC"
+        ],
+        "published": "2026-12-18T16:00:00-05:00",
+        "domain": "Geopolitics & Diplomacy",
+        "region": "Canada",
+        "score": 8.5,
+        "why": "Supreme Court to rule on Quebec's random police stops."
+      }
+    ],
+    "Wars & Conflicts": [
+      {
+        "title": "US Planning Military Operation In Cuba, Pentagon Held Secret Meetings: Report",
+        "summary": "Flight data analysed by CNN shows that there has been an uptick in US military cargo flights",
+        "link": "https://www.ndtv.com/world-news/us-planning-military-operation-in-cuba-pentagon-held-secret-meetings-report-12484995#publisher=newsstand",
+        "source": "NDTV",
+        "sources": [
+          "NDTV",
+          "WSVN",
+          "Truthout",
+          "CNN"
+        ],
+        "published": "2026-12-18T14:00:12-05:00",
+        "domain": "Wars & Conflicts",
+        "region": "US",
+        "score": 10.5,
+        "why": "Report: Trump admin planning Cuba military operation; Cuba discusses US plans."
+      },
+      {
+        "title": "Bengal mine explosion HIGHLIGHTS: 7 teams deployed underground for rescue operation",
+        "summary": "Bodies of six more miners located, toll goes up to 42 as search and rescue operations continue",
+        "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+        "source": "The Hindu",
+        "sources": [
+          "The Hindu",
+          "DW.com",
+          "Al Jazeera"
+        ],
+        "published": "2026-12-18T15:51:39-05:00",
+        "domain": "Wars & Conflicts",
+        "region": "India",
+        "score": 9.4,
+        "why": "Bengal coal mine blast toll rises to 42 amid rescue operations."
+      },
+      {
+        "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+        "summary": "Israeli Prime Minister Gadi Eisenkot says Israeli troops will stay in Gaza.",
+        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+        "source": "Al Jazeera",
+        "sources": [
+          "Al Jazeera"
+        ],
+        "published": "2026-12-18T15:06:49-05:00",
+        "domain": "Wars & Conflicts",
+        "region": "Global",
+        "score": 8.8,
+        "why": "Israeli military to remain in Gaza for extended period."
+      },
+      {
+        "title": "Safety undermined: on the Chinakuri mine disaster",
+        "summary": "The Chinakuri disaster shows India’s coal mines need a major safety upgrade",
+        "link": "https://www.thehindu.com/opinion/editorial/safety-undermined-on-the-chinakuri-mine-disaster/article71831576.ece",
+        "source": "The Hindu",
+        "sources": [
+          "The Hindu"
+        ],
+        "published": "2026-12-18T13:20:14-05:00",
+        "domain": "Wars & Conflicts",
+        "region": "India",
+        "score": 8.8,
+        "why": "Chinakuri mine disaster highlights need for safety upgrades in Indian coal mines."
+      },
+      {
+        "title": "Latest US military boat strike kills 3 in Caribbean",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5NTEc3MXJyQnd6b2tJU3BlU29Jd1lSRHBRNUlIaW44bDdVNktIWVJuTy1SN3Vpa1k0VE5ZVVZSYno1S2VQN3dOUkU5S3F0d2laMmp5b1JaT1dGVzFWNU1mcFdQSndyMUxtWDlKSUwwMmZaUXlCTlNCV3BiRTLSAYIBQVVfeXFMUFBYWUUyd3F0ckRVZE5SczVLTWMxSkM3aUFDMzlkNkg0TXRuaXY4bWNZdlRzMzZJVnBJelpWRFRua3dYLTl0ZzBKel92MFFyTjBuS3Z6UDRpdDJjQWFPMU9vSEFrb002VDBxeFRJWUtHeUpTRmhTelZHb2NvdGREVFJ4QQ?oc=5",
+        "source": "The Hill",
+        "sources": [
+          "The Hill",
+          "Drop Site News",
+          "SRN News",
+          "Mainline Media News",
+          "Al Jazeera",
+          "chinadailyhk",
+          "NBC News"
+        ],
+        "published": "2026-12-18T15:45:00-05:00",
+        "domain": "Wars & Conflicts",
+        "region": "Other",
+        "score": 8.5,
+        "why": "US military boat strike kills 3 in Caribbean."
+      }
+    ],
+    "Commodities & Prices": [
+      {
+        "title": "Oil Prices Rebound More Than 5% This Week as Middle East Tanker Attacks Renew Supply Concerns – WTI Closes at $81.25, Brent at $90.01",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZ1FuUzZ4VW1xMng4VXZpSDk3Z0NRdWNtVTdBLXB0R3lROGxsc0lEc2haTk5sTHZYUmVMckJqcm5fTE11dmlCd1FZVzZkNUxNRmE4OFJrQnV1U2lRNkVLR2djcjVaTS1CREF2RHpzZXVueHpUWkZvRVBETzZrN2l2b0dURDlRSEtjMXhrUk5nTkM4dWtLbFZmWk5JclBRRHBvdXNWOWJUXzVPbVlMVVo2ZllQYW03OFRvd0R1Vm9BbG5yaUk0UnpFaVFlbDhpUmhULUZOd3Y5Qks4LWxKVmtYUDZFUkhwOEI2RjZXVnlWWQ?oc=5",
+        "source": "EnergyNow.com",
+        "sources": [
+          "EnergyNow.com",
+          "Nasdaq",
+          "Oil & Gas 360"
+        ],
+        "published": "2026-12-18T16:04:00-05:00",
+        "domain": "Commodities & Prices",
+        "region": "Global",
+        "score": 8.4,
+        "why": "Oil prices rebound over 5% amid renewed Middle East tanker attacks."
+      },
+      {
+        "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+        "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
+        "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+        "source": "CNBC",
+        "sources": [
+          "CNBC"
+        ],
+        "published": "2026-12-18T15:06:55-05:00",
+        "domain": "Commodities & Prices",
+        "region": "Global",
+        "score": 7.8,
+        "why": "Oil gains over 5% as Iranian tanker attacks spread beyond Strait of Hormuz."
+      },
+      {
+        "title": "Maine heating oil prices drop below $5 for first time in months",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNM201VnZRLVoyd2JVaGdkMFRsNTdCMTJ5UE5jSE9oU2FwSVhaSzUycnNoZzFZcDQ3ei10UGx3YUlUQWswUmpjeUNFLTFqcWIwTFNWNk8wNGZTVFFCbEhXa3BzZ1psMkRsby1iU1pCSi1DZktxaXR5LXlWTWVfTXpuQmVnVXh4emRoeWpHZlhrZlVsZVN4dlhTeUdobXZTb2JMTXlkZ2RFUURqbGY4Nmc?oc=5",
+        "source": "Maine Public",
+        "sources": [
+          "Maine Public",
+          "WMTW",
+          "WABI"
+        ],
+        "published": "2026-12-18T16:11:00-05:00",
+        "domain": "Commodities & Prices",
+        "region": "Canada",
+        "score": 7.1,
+        "why": "Maine heating oil prices drop below $5 for the first time in months."
+      },
+      {
+        "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5",
+        "source": "Barchart.com",
+        "sources": [
+          "Barchart.com"
+        ],
+        "published": "2026-12-18T15:15:38-05:00",
+        "domain": "Commodities & Prices",
+        "region": "Global",
+        "score": 6.8,
+        "why": "Crude oil prices slip as Middle East oil flows remain resilient."
+      },
+      {
+        "title": "Weekly Graphic: Oil Price Fluctuations",
+        "summary": "",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3LXBHbXdCTGxMVkZlRXhaNTZRdmtMZXhzSDRQdnpXR244YVJXemszRUx6UURxWkY5ZXpuSF9HSUVESklIdkhHWXZIMDZKWklPcVRCWVpMQ1FHLTlFdDNDZEhTLTJoS1RNTV9KYU5Nc2dXa2FwVFBIN1d3?oc=5",
+        "source": "Geopolitical Futures",
+        "sources": [
+          "Geopolitical Futures"
+        ],
+        "published": "2026-12-18T16:11:11-05:00",
+        "domain": "Commodities & Prices",
+        "region": "Global",
+        "score": 5.8,
+        "why": "Weekly graphic illustrates oil price fluctuations."
+      }
+    ]
+  },
+  "market": [
+    {
+      "label": "S&P 500",
+      "price": 7301.33,
+      "change_pct": 1.4552691676984775,
+      "decimals": 2
+    },
+    {
+      "label": "Nasdaq",
+      "price": 24888.18,
+      "change_pct": 1.9164490945148795,
+      "decimals": 2
+    },
+    {
+      "label": "Nifty 50",
+      "price": 25728.55,
+      "change_pct": 0.24097676418328123,
+      "decimals": 2
+    },
+    {
+      "label": "TSX",
+      "price": 34779.31,
+      "change_pct": 0.7217135954521497,
+      "decimals": 2
+    },
+    {
+      "label": "USD/INR",
+      "price": 92.295,
+      "change_pct": 0.21694986920001358,
+      "decimals": 3
+    },
+    {
+      "label": "USD/CAD",
+      "price": 1.4418,
+      "change_pct": -0.43367382335690013,
+      "decimals": 4
+    },
+    {
+      "label": "US Dollar Index",
+      "price": 106.415,
+      "change_pct": 0.3441743873067657,
+      "decimals": 2
+    },
+    {
+      "label": "Gold",
+      "price": 3671.2,
+      "change_pct": -1.6976408718041496,
+      "decimals": 2
+    },
+    {
+      "label": "WTI Crude",
+      "price": 81.01,
+      "change_pct": -0.6134242707965986,
+      "decimals": 2
+    },
+    {
+      "label": "BTC",
+      "price": 45527.0,
+      "change_pct": -0.8216108539078955,
+      "decimals": 0
+    }
+  ],
+  "intelligence": null,
+  "intel_lite": {
+    "graph": {
+      "nodes": [
+        {
+          "id": "n1",
+          "label": "U.S. investigated Chinese…",
+          "type": "event",
+          "domain": "AI & ML",
+          "region": "US",
+          "detail": "65 stories across AI & ML, Geopolitics & Diplomacy, Stock Markets & Trading. Latest: Watch: Nvidia CEO Jensen Huang admits to more affairs with foreign women",
+          "sources": [
+            {
+              "title": "Watch: Nvidia CEO Jensen Huang admits to more affairs with foreign women",
+              "link": "https://www.thehindu.com/videos/watch-nvidia-ceo-jensen-huang-admits-to-more-affairs-with-foreign-women/article71823930.ece"
+            },
+            {
+              "title": "'Secret' Nvidia-China deal for Mellanox reportedly included thousands of GPUs",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWZKU1NNYWxyZnV5N0RzcllkNzI5c2lSbEZsTWRvSTRGekg0cjhmTGl5RVFWZHh6bmZfZDNqUlNRR0l1UUh1Um5lVDBqUUJHUldsN3lzNGFZNzEtOEd3OFY3MW9aZWZMaFU5UVNaYkFwMFdYSzhqRWJHajcyT1pLMDRFdjlfUQ?oc=5"
+            },
+            {
+              "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+              "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html"
+            }
+          ],
+          "thread": {
+            "id": 390,
+            "stories": 65,
+            "days": 50,
+            "first_seen": "2026-10-29"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 235,
+            "last7": 8,
+            "prev7": 26,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Cooling off: 8 stories in the last week vs 26 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 5,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n2",
+          "label": "Stock Market Outlook Today,…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "India",
+          "detail": "64 stories across Commodities & Prices, Stock Markets & Trading, Technology & Semiconductors. Latest: Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps",
+          "sources": [
+            {
+              "title": "Stock Market Outlook 2027: Sensex at 1 Lakh, Nifty at 30,000; ICICI Direct Bets On Midcaps, Smallcaps",
+              "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPblVoTnFtemZDLU5MczhaQV9kd3dsUGRhYnFGZlhoV0VST05DZmdTSFdCemxYNUppa0YzZnJKcFMxbkNweW05d3Jlc25NYlpBMmlrTURpNkc1U2RvU3RqSzFvNlpjdEg4SDVRNUNuQm5pa19Db1ZIX2FHWDcxbDBsS1JsUDROMlJzLW1Lamc2cEtYVXlJVEEzWENRRFg0WnowcEtqMXlnT1Zfd1h3dy1XUUp2bUMwSEpJOGhJWDdCd1UzQWg4YWlaQmQxNDFMQW90UjBlNTdSSUpQenByR0VsN2VRWdIB6AFBVV95cUxPbU9HZ1NpUzZmbFFBd1NLbGNQb21wNjY0Q2lLcHNaQ1I4TDllNk14S1E1QjlyTTZTV0RaWVNQcm4zV0NVdGtSNkNoZ09yYXVjNnJCMXN3ZnU0OEt1X19LTmRzMUZSNDgtU0RiNXlYWld1aU5jWkloSW1nbTd4dDNXU25PNl9NcnAxNUs0cVpMb3piSDBiM29ZWXcyaDZvY2FWeVBsQXZZVFhxOTBGUlBYNTBMbmtud0JIdkdncWdKSnZrRXRRV2RiU3ZEc1pTQTN3b09Sdk4tanpmRnh0WDJCYUJpX21nZVZi?oc=5"
+            },
+            {
+              "title": "Stock Market Highlights: Sensex Ends Flat, Nifty At 25,660; Trent, ITC Gain, Infosys, Wipro Drag",
+              "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQalBwMk5iX1diM09fNUNfVm1tZTJndFAzMDRsY3E3Vk9BTVFjU01lZ2U4aEJzNmdZWngxMXdWOG9TRmQ2UVJNV0M3bzJkQzNBaFNDZkNMR0J5ZnA0VkNQZHY2UjliYkdFdlM1azdBQnJId0tGbkRxYTVVY1MyWmJkTy15WGQ4RHI4ZlhIbWFkdDBLbkhJSURud0ZYZ1BjRHlLLWFaS3o1aV9VUEx4SmdQTmVseGhpaEhXSHNLMzlEaW1UZGRLZmpIZV9YRDlpSGFHVTlJUXVUNFBMVjFCV1Rmc3N6bWhYXzVPcmh0RUJCaFRlRHpxcjFNV1p5UUROX1E4QmJhaTVjdzlmM3NNc3lMems1eWd3clJsYjNRUlA2VdIBpwJBVV95cUxPLXVMMldxem9EZ0N3SFlVaE0ybkpheGZxZTJYUXRTWlc4aEZfMzhYRzk4b21MSjBjM2pmLXdKQ050MVlqNV9wNEJJYzZlRm01bG1ZNkFZTWFuc2xMR2MyQmZmcDgxMC1CX3U3c2w1MXlkd0hZVTh4X0RXRHhrSGRMV1EwY1ZwRGp0azdJZ0lpSXhmQ201clBKTVB1c2xRU083bFpic0Vrbmd4TWVXLVBXTFFJOXJNSTJyaE1ZSEZlRXA2Z3o3V2poQ2ZLX0Mwbjh2dmpjRW94Q0FnY2loNzRzaXI2aFpvVHNkcDU0S1RWeU5xajhENllNY1VOMVlOMHdCV0Q2WjJkNElsT0JqMVgxNTZ5UE9uRDI5eWkxQjBuQUNsMkVhbWU0?oc=5"
+            },
+            {
+              "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News",
+              "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 154,
+            "stories": 64,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 182,
+            "last7": 15,
+            "prev7": 18,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "Jensen Huang's testimony regarding Nvidia's performance and potential dealings with China continues to face scrutiny and leads to further investigations.",
+                "then": "Investor confidence in Nvidia (NVDA) could erode, leading to a significant stock price decline and impacting the broader semiconductor market, especially given the company's pivotal role in AI.",
+                "status": "partly",
+                "created": "2026-12-05",
+                "evidence": "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem; 5-star analyst revamps Nvidia target, warns stock hasn’t bottomed; Nvidia Says It Can Track Its Chips. Can It Stop a Sale?; Incoming House Intel chair vows to seek Rubio memo that kic"
+              },
+              {
+                "if": "China offers sustained stock market support",
+                "then": "Copper prices could continue to rise, benefiting commodity-exporting nations and potentially signaling a broader economic recovery in China.",
+                "status": "unclear",
+                "created": "2026-11-27",
+                "evidence": "Headlines mention oil prices firming up but do not link it to sustained stock market support from China."
+              },
+              {
+                "if": "China's stock exchanges fully reverse margin rule easing to steady the market",
+                "then": "A potential short-term stabilization of Chinese equities, but could signal underlying economic weakness and reduce liquidity for growth companies.",
+                "status": "unclear",
+                "created": "2026-11-22",
+                "evidence": "Headlines do not mention China's stock exchanges, margin rule easing, or any official announcements from Chinese financial regulators regarding margin trading rules."
+              }
+            ],
+            "hit_rate": 0.562,
+            "note": "Steady: 15 stories in the last week vs 18 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 7,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n3",
+          "label": "Will the Bank of Canada…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "India",
+          "detail": "42 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: India's inflation stays above tolerance band, backing RBI’s steep rate hike",
+          "sources": [
+            {
+              "title": "India's inflation stays above tolerance band, backing RBI’s steep rate hike",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5"
+            },
+            {
+              "title": "Hawkish and confident: Decoding the RBI's 50-basis points rate hike",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOODdMb1VqRXhaelNDckI2Ukhadno4QnM0Z1FFaXNMZ01IdVBXSXo0SnFjU3lIallIMVliOVZDWDlzZ1c2ck5RVkhWWVctT1RubVE2QmY4TS1ab0xISWFmanZNaUMyUF92WVRwN29ib0NScVZIdXhRMWVKUjQtYkpVNGtmekxXeEhIaUU2dmFVOWVnX0RGeWY1OHVwRG9nbk5QcDlLTWlSS0FSSUcxZ1dCTlpOX2p2SHhSUG84?oc=5"
+            },
+            {
+              "title": "Big banks lift prime rate after Bank of Canada hike",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaGY5aU1GUWRTOE55c0FPVXN3cGY5SWlxb1RwNFFVbFdTa2xKNFNOM3k3N001allrTjdJMHNqbklWOE01LVFJb2dTUHFlYVZ0aFB6VHZvcVpzRVA5Q0FpMlh2MmZtMnd6Zkl3ZDI1dWxleTVsTklVSUxYb0ZRV3N3V2J1T1dXeUFjTUFNSUVWQVF3bjljcDBwQXBtS2p5cFpqZDg2akowNWNpSGNncTJ2WjZ5X2xNaW8yc3c?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 292,
+            "stories": 42,
+            "days": 52,
+            "first_seen": "2026-10-27"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 231,
+            "last7": 19,
+            "prev7": 37,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "Bank of Canada proceeds with a December rate hike",
+                "then": "Increased pressure on the Canadian economy, potentially leading to a slowdown in consumer spending and a cooling housing market.",
+                "status": "partly",
+                "created": "2026-11-30",
+                "evidence": "Headlines mention the Bank of Canada is hiking, but do not detail the impact on the Canadian economy, consumer spending, or housing market."
+              },
+              {
+                "if": "The Bank of Canada's warnings about broadening inflation lead to aggressive interest rate hikes.",
+                "then": "This could dampen consumer spending and business investment in Canada, potentially leading to slower economic growth or a recession.",
+                "status": "happened",
+                "created": "2026-11-24",
+                "evidence": "Fed, Bank of Canada set for year-end rate hikes to tackle inflation"
+              },
+              {
+                "if": "China's Central Bank continues to tweak Forex Reserve Rules to steady the Yuan.",
+                "then": "This could lead to increased volatility in currency markets and potentially impact trade dynamics between China and its major trading partners, including the US and Canada.",
+                "status": "unclear",
+                "created": "2026-11-13",
+                "evidence": "Headlines mention China's stock exchanges and market outlook, but not specific Forex Reserve Rule tweaks or their impact on the Yuan."
+              }
+            ],
+            "hit_rate": 0.667,
+            "note": "Cooling off: 19 stories in the last week vs 37 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 12,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "42 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: India's inflation stays above tolerance band,…",
+            "points": [
+              "42 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: India's inflation stays…",
+              "Driven by: Federal Reserve Interest… (shares: inflation, interest,…); US Stock Markets this week:… (shares: hike, rate)",
+              "Leads to: Fed's Musalem and Logan… (shares: bank, inflation,…); Explained: Why US Fed… (shares: hike, inflation, rate);…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n4",
+          "label": "Global oil prices jump as…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "39 stories across Commodities & Prices, Wars & Conflicts. Latest: Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+          "sources": [
+            {
+              "title": "Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+              "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDlla0VMVUp4OXNmOHRqNi1iT2lGSDJ1a08wYkVJZjVJcFBkVnFxZ0ZjbnNvem5VVHl3S3ZObHdjOEhUTm5mYXlBeTh5eWJQNnRJb1lGVDZxVXBJXzJQdDdwMU50c3RTV0xvRnNmN0VBcmNaX1lmMzdXOFpJNU9SZ2FxdDRpYWRoa0VsemM1N2ZjdXlVZlRTZUF3R1BuSE1TVlZ1c2FB?oc=5"
+            },
+            {
+              "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire",
+              "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+            },
+            {
+              "title": "Gold and silver slide as renewed Middle East attacks boost oil, fuel inflation concerns – Kitco AM Report",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSjV2Sm9weUNfUy1NOUVyRFRVN1pDVmo4QlkxZHoxU0hYY1dzaU5vT0N1VlVUUTJsUTB3LTNjVXlBdHBicWQtZWR5MXExZWpobDRyZTgtLW1wbXlCMC1XcHNLVm4xb3Y2Si1WTDJwMlZQRnRHZGJSRFUxQkY3ZUsyM3hUQmJiZ2RHN2ZiMVhMUFdTMl9KNmVBa2s2YWtWdWNnTldnemxKZHlmNUhDcHBEdE5lRWhJY0FVUzhNQg?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 16,
+            "stories": 39,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 205,
+            "last7": 18,
+            "prev7": 16,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "Continued escalation of tanker attacks in the Middle East.",
+                "then": "Significant disruption to global oil supply, leading to sustained high oil prices and potential economic slowdown.",
+                "status": "open",
+                "created": "2026-12-17",
+                "evidence": ""
+              },
+              {
+                "if": "The conflict between Afghanistan and Pakistan escalates into direct military confrontation.",
+                "then": "Regional instability would increase, potentially drawing in other regional powers like India and impacting global commodity prices, particularly oil.",
+                "status": "open",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention oil prices climbing due to Iran's tanker attacks and crude prices soaring as Iranian attacks threaten Middle Eastern oil exports, but there is no mention of a conflict escalation between Afghanistan and Pakistan or its impact on regional instability or commodity prices."
+              },
+              {
+                "if": "US-Iran tensions escalate significantly following Iran's claim of capturing a US vessel and ongoing hostilities in the Strait of Hormuz.",
+                "then": "Commodity prices, particularly crude oil, could surge due to supply disruption fears, impacting global markets and potentially leading to further interest rate hikes by central banks to combat inflation.",
+                "status": "partly",
+                "created": "2026-12-05",
+                "evidence": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz; Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib; DW News. . Saudi-backed Yemeni forces said they repelled a fresh Houthi offensive aimed at advancing toward the western city o"
+              }
+            ],
+            "hit_rate": 0.531,
+            "note": "Steady: 18 stories in the last week vs 16 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 9,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "39 stories across Commodities & Prices, Wars & Conflicts. Latest: Crude Prices Slip as Middle East Oil Flows Remain Resilient",
+            "points": [
+              "39 stories across Commodities & Prices, Wars & Conflicts. Latest: Crude Prices Slip as Middle East Oil Flows Remain…",
+              "Leads to: Oil Prices Could Top $150… (shares: crude, diplomatic, oil); Stock markets decline in… (shares: crude, oil,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n5",
+          "label": "Wall Street loses ground…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "39 stories across Commodities & Prices, Stock Markets & Trading, Technology & Semiconductors. Latest: Would a cyberattack raise gas and heating oil prices?",
+          "sources": [
+            {
+              "title": "Would a cyberattack raise gas and heating oil prices?",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcWlsVHdWNzZuVE5wRjhxdFhoOWxSbDhYeFZlR3JQM3h4U3RPZmdiZnhWSHhsbFZIZmw2MEpING4wU3pBcVVaV1RsaVZzTXF1UW1GcjI1Z3ByaGJmZUV6UUFqTVZ1UTBjUTNacEl5T3lNU3poNDdPZ0tXR2lSeGZheDY2UQ?oc=5"
+            },
+            {
+              "title": "Seoul stocks open higher on Wall Street gains, falling oil prices",
+              "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIMWk0OVQxYWM1MjJUUlpRXzNtQU11UXJuOFdwNndNNFlZRDJkUzNFal9McFBnN3ZOdXB2T0d2WV9ZTW00X01iRXgtVVk4QmM3QVg5cUExckdyUQ?oc=5"
+            },
+            {
+              "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+              "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
+            }
+          ],
+          "thread": {
+            "id": 3,
+            "stories": 39,
+            "days": 55,
+            "first_seen": "2026-10-23"
+          },
+          "history": {
+            "days_running": 56,
+            "stories": 320,
+            "last7": 21,
+            "prev7": 31,
+            "trend": "cooling",
+            "first_seen": "2026-10-23",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Cooling off: 21 stories in the last week vs 31 the week before (first seen 56 days ago)."
+          },
+          "impact": {
+            "score": 10,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "Wall Street loses ground… lifts S&P 500",
+            "headline": "39 stories across Commodities & Prices, Stock Markets & Trading, Technology & Semiconductors. Latest: Would a cyberattack raise gas and…",
+            "points": [
+              "39 stories across Commodities & Prices, Stock Markets & Trading, Technology & Semiconductors. Latest: Would a…",
+              "Driven by: Global oil prices jump as… (shares: oil, prices); Gold, Silver Prices Fall… (shares: fall, prices)",
+              "Leads to: Oil Prices Could Top $150… (shares: fall, oil, prices); US Stock Markets this week:… (shares: street, wall,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n6",
+          "label": "Oil Prices Could Top $150…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "39 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: Iran hits at least eight oil tankers in a day, sources say",
+          "sources": [
+            {
+              "title": "Iran hits at least eight oil tankers in a day, sources say",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5"
+            },
+            {
+              "title": "Iran attacks most tankers in single day since start of war",
+              "link": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+            },
+            {
+              "title": "U.S. Crude Oil Inventories Unexpectedly Fall By 2.1 Million Barrels",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNzV5eHVTSG5vRVhxRE5HZUVtSzh1WFJ5bkZZQnAxcUczRGVKVVZkWmNUdGVkMzVrTmRiWmJpaXVlcTRVWk9oS3FzWEpLM1J2cm5jbkdRX3pJTGNpbGM0SVhneHI1b0dGYmFFM0J6WmF5TWZLOGZCbTc0QzNQNm84enB1ZVQ3akNTV1RTRmZoLXI3LWdpbTFQZQ?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 152,
+            "stories": 39,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 234,
+            "last7": 20,
+            "prev7": 18,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "Continued escalation of tanker attacks in the Middle East.",
+                "then": "Significant disruption to global oil supply, leading to sustained high oil prices and potential economic slowdown.",
+                "status": "open",
+                "created": "2026-12-17",
+                "evidence": ""
+              },
+              {
+                "if": "The conflict between Afghanistan and Pakistan escalates into direct military confrontation.",
+                "then": "Regional instability would increase, potentially drawing in other regional powers like India and impacting global commodity prices, particularly oil.",
+                "status": "open",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention oil prices climbing due to Iran's tanker attacks and crude prices soaring as Iranian attacks threaten Middle Eastern oil exports, but there is no mention of a conflict escalation between Afghanistan and Pakistan or its impact on regional instability or commodity prices."
+              },
+              {
+                "if": "US-Iran tensions escalate significantly following Iran's claim of capturing a US vessel and ongoing hostilities in the Strait of Hormuz.",
+                "then": "Commodity prices, particularly crude oil, could surge due to supply disruption fears, impacting global markets and potentially leading to further interest rate hikes by central banks to combat inflation.",
+                "status": "partly",
+                "created": "2026-12-05",
+                "evidence": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz; Iran war live: Araghchi urges talks; Houthis fire four missiles at Marib; DW News. . Saudi-backed Yemeni forces said they repelled a fresh Houthi offensive aimed at advancing toward the western city o"
+              }
+            ],
+            "hit_rate": 0.583,
+            "note": "Steady: 20 stories in the last week vs 18 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 13,
+            "size": "big",
+            "sure": "low",
+            "when": "days",
+            "top5": 4
+          },
+          "card": {
+            "so_what": "",
+            "headline": "39 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: Iran hits at least eight oil tankers in a day, sources…",
+            "points": [
+              "39 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: Iran hits at least eight oil…",
+              "Driven by: Global oil prices jump as… (shares: crude, diplomatic, oil); Wall Street loses ground… (shares: fall, oil,…",
+              "Leads to: Stock markets decline in… (shares: crude, day, oil); After months of threats by… (shares: iran, oil, war);…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n7",
+          "label": "Iran warns of response…",
+          "type": "event",
+          "domain": "Geopolitics & Diplomacy",
+          "region": "Global",
+          "detail": "30 stories across Geopolitics & Diplomacy, Wars & Conflicts. Latest: US Warns Netanyahu Against Uncoordinated Military Action in Iran",
+          "sources": [
+            {
+              "title": "US Warns Netanyahu Against Uncoordinated Military Action in Iran",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUHVhMkJfeDhNY1hybUxzTTJnallUOGY4TFVaTzRMVzN3U2YyaFhLTG1QUUxWdVVEczFDSG9BZEV6Y1BGb29tTVBuOE95dVowamNhd2NvMUVqdWFQY1ZpZlgzY3RZb3R5dGxBeElLNVc0QlFVeTcxUnhvN1hNLWF1RkN5ZUJfdnFVM24tTUhKZUpNSEJ0VDIzejYwWE1FVWY3dzBlNWlLSFV4RE9Ja0w0RzNGTC0?oc=5"
+            },
+            {
+              "title": "US said to warn Israel against military action on Iran",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcWFDbmFZaFU5eE9XZHR1UXE4Vy01cW5OSVF3V054ekUxbGRlNHRuTTBWWmJoNUFpVTl3SkhPMmxiYWpEV2w3YUVuTlBybjRUYVlGRnd5bFhPaHV3ZTVOaXdINEU2R2lOOC16SEhrRW1Lb0pVZ09KQ2x4YUNnb0pTbVFlYlNPTHV1T0RMT0hVaWFIYXp3LWFLeDdnbEViMHd2?oc=5"
+            },
+            {
+              "title": "Israel Ready To Strike Iran Without US Help? Netanyahu's Military Warning Explained",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaHlHbkNTbVZEbzNod09jNF82ZENZeVB0VE1UWXN6WloyZG14OHl2Yk1VVTYxVE16ZVBER29odjVrdjhQbmN3S3ZnSFh3R2hhbGg3RHlQOU43QmJTMXZzOEx1ZUttZ3V6WldKZ1JscHdWckdNMmVFU3FWMXJBLXJBWDQ1enBDLUh4a3QzcGhoM2hOOUprWG9BeWNESzBJZ3MzRWRUTnQ0bXRkV3JxQ1VYX25lY01iVFdIWEdRd3ZtSDc1czJfUEQzcFdkbEdac2lt0gHWAUFVX3lxTE5nVUZHZXQyNC1MMFpZaG9jSTM3Zl9SNUFwV2VMS2VCb2tJUFpVVVJLXzN1eVU3Z0hJZDNLSmxxdU5YQXZOTm1odkdFM18xOG1rRFBKcUptUWQwMWhIZGpZOGw2UVRyOGpfekJ6QlAtZFZnQzNLSldHWmJRLVBERnJTdlNNZTdkcTZTeUs4TjJjcXJCWWRpUGUtOGRINkZYOTU5SGRfSW53aWFmZHNvSHZzUklBS2RmTzgwWE9FVFQ4TDJ4Y3hlOXo3WGhNeVdjcjhFR2luX3c?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 42,
+            "stories": 30,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 83,
+            "last7": 4,
+            "prev7": 4,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 4 stories in the last week vs 4 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 3,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n8",
+          "label": "Apple Joins Nvidia in the…",
+          "type": "event",
+          "domain": "Stock Markets & Trading",
+          "region": "US",
+          "detail": "28 stories across Stock Markets & Trading, Technology & Semiconductors. Latest: Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+          "sources": [
+            {
+              "title": "Nvidia’s stock is ‘a political target,’ claims analyst — and it’s given back nearly all the gains since Huang’s return",
+              "link": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories"
+            },
+            {
+              "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+              "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html"
+            },
+            {
+              "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector stabalizes",
+              "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 62,
+            "stories": 28,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 205,
+            "last7": 9,
+            "prev7": 15,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Cooling off: 9 stories in the last week vs 15 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 6,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n9",
+          "label": "US Stock Markets this week:…",
+          "type": "event",
+          "domain": "AI & ML",
+          "region": "US",
+          "detail": "24 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+          "sources": [
+            {
+              "title": "US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI stocks extend Wall Street rally for 2nd day; Accenture Q1 out",
+              "link": "https://www.livemint.com/market/stock-market-news/us-markets-today-nasdaq-rises-3-nvidia-soars-10-as-ai-stocks-extend-wall-street-rally-for-2nd-day-accenture-q1-out-11797520843030.html"
+            },
+            {
+              "title": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
+              "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories"
+            },
+            {
+              "title": "Stocks fall before Nvidia earnings, Fed meeting",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 155,
+            "stories": 24,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 56,
+            "stories": 310,
+            "last7": 22,
+            "prev7": 31,
+            "trend": "cooling",
+            "first_seen": "2026-10-23",
+            "past_predictions": [
+              {
+                "if": "The US Federal Reserve signals further aggressive interest rate hikes.",
+                "then": "Indian stock markets (Nifty 50) could experience significant downward pressure due to capital outflows and increased borrowing costs for Indian companies.",
+                "status": "open",
+                "created": "2026-12-13",
+                "evidence": ""
+              },
+              {
+                "if": "The Federal Reserve hikes interest rates more aggressively than anticipated.",
+                "then": "Global stock markets, particularly in the tech sector, could experience a significant downturn, impacting Canadian markets and potentially leading to a contraction in venture capital funding.",
+                "status": "partly",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention 'Interest Rates in 2027: Fed and ECB Turn Hawkish as Bank of England Surprises Markets' and 'Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared', suggesting a hawkish turn but also a positive market reaction, not a significant downturn."
+              },
+              {
+                "if": "Nvidia's internal investigations reveal significant misconduct or systemic control failures.",
+                "then": "Nvidia's stock could face a prolonged downturn, impacting the broader AI and semiconductor markets, and potentially leading to leadership changes.",
+                "status": "partly",
+                "created": "2026-12-04",
+                "evidence": "Lawmakers Push a Novel High-Tech Fix to Keep Nvidia’s AI Chips Out of China; Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem; 5-star analyst revamps Nvidia target, warns stock hasn’t bottomed; Nvidia Says It Can Track Its Chips. Can"
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "Cooling off: 22 stories in the last week vs 31 the week before (first seen 56 days ago)."
+          },
+          "impact": {
+            "score": 10,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "US Stock Markets this week:… lifts S&P 500",
+            "headline": "24 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: US Markets Today: Nasdaq rises 3%, Nvidia soars 10% as AI…",
+            "points": [
+              "24 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: US Markets Today: Nasdaq rises 3%, Nvidia…",
+              "Driven by: Wall Street loses ground… (shares: street, wall, week); Stock Market Outlook Today,… (shares: key, stock)",
+              "Leads to: Federal Reserve Interest… (shares: decision, rate, week); Explained: Why US Fed… (shares: fed, hike, rate);…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n10",
+          "label": "Federal Reserve Interest…",
+          "type": "event",
+          "domain": "Finance & Banking",
+          "region": "US",
+          "detail": "23 stories across Finance & Banking, Stock Markets & Trading. Latest: Federal Reserve Raises Interest Rates as Farm Debt Mounts",
+          "sources": [
+            {
+              "title": "Federal Reserve Raises Interest Rates as Farm Debt Mounts",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZHRJUm1PaGdtRmFsQWdXb3ZjLS1rOURyQzZ6RC0tNlVoU0o5RkxJT2JGZTd5eFRmMC1CNjQ3bkFwdDJaby1EQ1NIWG04OU42bG5ZWlEwVE5yU1V4S3ZzRjBGMWMwdmdDMWNqWjRFbWM2ckIyQTdsdTV4ZzU5eDJ3RkFTSU9TVWFWWUtGRHFua3lOVVZWVFBj?oc=5"
+            },
+            {
+              "title": "US Federal Reserve raises interest rates by 0.25 percentage points",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWpncFBQcTB2WEdyWV9VMmNvWl9VYXU1TGRvR192c0YxTXdwSHlaWTduZ2JlSmwyVDZReVc4N1IwM0lUejRwcmhoRjdPQUpGd3J6NEhZTDExS2Itdk1pc3QxRC1OTmMxMkRpREZEY0ZkM1Q2OUVCRS1iY3RSR2plUEpXV0x2Qk9JM2NIRkRFNEpOT0MyLW5J?oc=5"
+            },
+            {
+              "title": "What to Expect from the Fed’s Decision on Interest Rates Today",
+              "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMUh4TUo3NlYwdWxvdGFFdTlhZmtPenpHZjNic0xUN0daTkZOcnBiTEtJMy1NWk9ZSzBEclo2bDE1czBpdEpURDUzV25zY1FiVmJoNW04Z1B4cE8xNXhMQkFUOUhDZDVzTnVwTDdtanZEMnRqeEo0cnJvaEo2VW5ZYmVIMTdIMkNKS2V4ajl0RlNtNm81MVNKaGpyM2xlWUd3YnZfV0FmMzdGV3MtNmdlWnpUNlQ?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 130,
+            "stories": 23,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 101,
+            "last7": 6,
+            "prev7": 11,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "The US Federal Reserve signals further aggressive interest rate hikes.",
+                "then": "Indian stock markets (Nifty 50) could experience significant downward pressure due to capital outflows and increased borrowing costs for Indian companies.",
+                "status": "open",
+                "created": "2026-12-13",
+                "evidence": ""
+              },
+              {
+                "if": "The Federal Reserve hikes interest rates more aggressively than anticipated.",
+                "then": "Global stock markets, particularly in the tech sector, could experience a significant downturn, impacting Canadian markets and potentially leading to a contraction in venture capital funding.",
+                "status": "partly",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention 'Interest Rates in 2027: Fed and ECB Turn Hawkish as Bank of England Surprises Markets' and 'Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared', suggesting a hawkish turn but also a positive market reaction, not a significant downturn."
+              },
+              {
+                "if": "Federal Reserve signals more than three rate hikes",
+                "then": "Significant upward pressure on global interest rates, potentially triggering a sharper economic slowdown and increased market volatility.",
+                "status": "partly",
+                "created": "2026-11-30",
+                "evidence": "Headlines indicate the Federal Reserve is expected to hike interest rates, but do not specify if it signals more than three hikes or discuss upward pressure on global interest rates."
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "Cooling off: 6 stories in the last week vs 11 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 13,
+            "size": "big",
+            "sure": "low",
+            "when": "days",
+            "top5": 3
+          },
+          "card": {
+            "so_what": "",
+            "headline": "23 stories across Finance & Banking, Stock Markets & Trading. Latest: Federal Reserve Raises Interest Rates as Farm Debt Mounts",
+            "points": [
+              "23 stories across Finance & Banking, Stock Markets & Trading. Latest: Federal Reserve Raises Interest Rates as Farm…",
+              "Driven by: US interest rates held… (shares: higher, inflation,…); US Stock Markets this week:… (shares: decision, rate,…",
+              "Leads to: Explained: Why US Fed… (shares: federal, inflation, rate); Fed's Musalem and Logan… (shares: inflation,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n11",
+          "label": "Stock markets decline in…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "India",
+          "detail": "22 stories across Commodities & Prices, Stock Markets & Trading. Latest: Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+          "sources": [
+            {
+              "title": "Sensex gains 105 points, Nifty ends above 25,950 amid caution ahead of U.S. Fed decision",
+              "link": "https://www.thehindu.com/business/markets/sensex-gains-105-points-nifty-ends-above-25950-amid-caution-ahead-of-us-fed-decision/article71795542.ece"
+            },
+            {
+              "title": "Sensex drops 71 points on profit taking in banking, pharma shares ahead of U.S. Fed decision",
+              "link": "https://www.thehindu.com/business/markets/sensex-drops-71-points-on-profit-taking-in-banking-pharma-shares-ahead-of-us-fed-decision/article71791097.ece"
+            },
+            {
+              "title": "Sensex Rallies Over 500 Points in Early Trade, Nifty Crosses 25,800 on Sustained FII Inflows",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY28xaGs3WHVUa0cwbzgwdDhGcWdPMHg3S0lYRDdneEt3ZHBlc0dES1VmUFVZUWhBNHRRWG9mMEh2WU1ES29RRUpualJKR2pnaTl4UWpmSHpvUTh5QmdnU0xBRndpeGN6ZU1OdUEzc3lkbXVBV2xrVnlhVU8yemNMYkJvV19EQVVqYmdLcGt2TDRhbzRuU21yeFI5bWlYVVdYWE1qVDh0ejBFOVJQNWVJR3pERVZEX0Z0UlU5NFJR?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 224,
+            "stories": 22,
+            "days": 52,
+            "first_seen": "2026-10-26"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 208,
+            "last7": 14,
+            "prev7": 25,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "The US Federal Reserve signals further aggressive interest rate hikes.",
+                "then": "Indian stock markets (Nifty 50) could experience significant downward pressure due to capital outflows and increased borrowing costs for Indian companies.",
+                "status": "open",
+                "created": "2026-12-13",
+                "evidence": ""
+              },
+              {
+                "if": "The Federal Reserve hikes interest rates more aggressively than anticipated.",
+                "then": "Global stock markets, particularly in the tech sector, could experience a significant downturn, impacting Canadian markets and potentially leading to a contraction in venture capital funding.",
+                "status": "partly",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention 'Interest Rates in 2027: Fed and ECB Turn Hawkish as Bank of England Surprises Markets' and 'Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared', suggesting a hawkish turn but also a positive market reaction, not a significant downturn."
+              },
+              {
+                "if": "Jensen Huang's testimony regarding Nvidia's performance and potential dealings with China continues to face scrutiny and leads to further investigations.",
+                "then": "Investor confidence in Nvidia (NVDA) could erode, leading to a significant stock price decline and impacting the broader semiconductor market, especially given the company's pivotal role in AI.",
+                "status": "partly",
+                "created": "2026-12-05",
+                "evidence": "Harsh: Jensen Huang Is “the Patient Zero for What Ails Nvidia,” per Catherine Rampell. Nvidia’s Board Has a Problem; 5-star analyst revamps Nvidia target, warns stock hasn’t bottomed; Nvidia Says It Can Track Its Chips. Can It Stop a Sale?; Incoming House Intel chair vows to seek Rubio memo that kic"
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "Cooling off: 14 stories in the last week vs 25 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 10,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "22 stories across Commodities & Prices, Stock Markets & Trading. Latest: Sensex gains 105 points, Nifty ends above 25,950 amid caution…",
+            "points": [
+              "22 stories across Commodities & Prices, Stock Markets & Trading. Latest: Sensex gains 105 points, Nifty ends above…",
+              "Driven by: Stock Market Outlook Today,… (shares: nifty, points, rally); Oil Prices Could Top $150… (shares: crude, day,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n12",
+          "label": "After months of threats by…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Canada",
+          "detail": "21 stories across Commodities & Prices, Geopolitics & Diplomacy, Stock Markets & Trading. Latest: Why Trump’s ‘biggest oil deal’ ever with Venezuela is hitting Canada’s bottom line",
+          "sources": [
+            {
+              "title": "Why Trump’s ‘biggest oil deal’ ever with Venezuela is hitting Canada’s bottom line",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXNwYi1QM3lDNzFJRVgtcjRPQm9iQTBYV0NVOHJhTlAyZF91UVY5aWxiakpIX1RzMGV4Yjk3OXdJMmlneXQxR0NoRnBjQkVwZVN3QnpOM09BMUVsVmVKdnJFM0tqN1gxMmZNc1VvVEU4RWs1b3BweXJDclEwZy1jMHVvSGVRSHlISWJFZUNvSU5Sa3JERkR3TnAzb3FmbG9fRE02XzJnTQ?oc=5"
+            },
+            {
+              "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
+              "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html"
+            },
+            {
+              "title": "Trump says resumption of war with Iran 'highly unlikely'",
+              "link": "https://www.thehindu.com/news/international/trump-says-resumption-of-war-with-iran-highly-unlikely/article71683793.ece"
+            }
+          ],
+          "thread": {
+            "id": 259,
+            "stories": 21,
+            "days": 52,
+            "first_seen": "2026-10-26"
+          },
+          "history": {
+            "days_running": 56,
+            "stories": 309,
+            "last7": 27,
+            "prev7": 29,
+            "trend": "steady",
+            "first_seen": "2026-10-23",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 27 stories in the last week vs 29 the week before (first seen 56 days ago)."
+          },
+          "impact": {
+            "score": 4,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n13",
+          "label": "Gold, Silver Prices Fall…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "India",
+          "detail": "19 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: OYO shares hit 20% upper circuit on listing day, surges 24% from IPO price; Should you buy, book profits or hold?",
+          "sources": [
+            {
+              "title": "OYO shares hit 20% upper circuit on listing day, surges 24% from IPO price; Should you buy, book profits or hold?",
+              "link": "https://www.livemint.com/market/stock-market-news/oyo-shares-hit-20-upper-circuit-on-listing-day-surges-24-from-ipo-price-should-you-buy-book-profits-or-hold-11797583039044.html"
+            },
+            {
+              "title": "This smallcap cable stock falls 29% in six months - Motilal Oswal sees 41% upside - Do you own it? Check target price",
+              "link": "https://www.livemint.com/market/stock-market-news/this-smallcap-cable-stock-falls-29-in-six-months-motilal-oswal-sees-41-upside-do-you-own-it-check-target-price-11797613813746.html"
+            },
+            {
+              "title": "This smallcap textile stock rallies 75% in 2026 so far, PL Capital sees 23% upside - Should you buy? Check target price",
+              "link": "https://www.livemint.com/market/stock-market-news/this-smallcap-textile-stock-rallies-75-in-2026-so-far-pl-capital-sees-23-upside-should-you-buy-check-target-price-11797522992883.html"
+            }
+          ],
+          "thread": {
+            "id": 623,
+            "stories": 19,
+            "days": 45,
+            "first_seen": "2026-11-03"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 255,
+            "last7": 22,
+            "prev7": 24,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 22 stories in the last week vs 24 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 5,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n14",
+          "label": "Gold Falls to Three-Month…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "US",
+          "detail": "19 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold holds steady as markets assess Fed rate outlook",
+          "sources": [
+            {
+              "title": "Gold holds steady as markets assess Fed rate outlook",
+              "link": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-assess-fed-rate-outlook/articleshow/136806777.cms"
+            },
+            {
+              "title": "Higher oil prices and policy changes fuel Canadian energy acquisitions",
+              "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNlVmZi1sSzBhV1hnUEtGS0tScHUzQTRDS1ZGeE1ESmxTSVVLckNBZFpVbk9XaGhpVlFJNDFETGRBUXlUc182OE0zZW5Ddi1LamNxODZyODlzajRrVGFhQjJIR1FldFY2NWtfaXpYM2ZNOEFtcVZEWWxpS0NWYWM4U0x5VU01MG11Mll2SnluX2hTMEdRVFdsS0V5bThUVVJsc2c?oc=5"
+            },
+            {
+              "title": "Gold falls as rising oil prices stoke rate hike fears",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 74,
+            "stories": 19,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 196,
+            "last7": 21,
+            "prev7": 28,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Cooling off: 21 stories in the last week vs 28 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 8,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "Gold Falls to Three-Month… hurts Gold",
+            "headline": "19 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold holds steady as markets assess Fed rate…",
+            "points": [
+              "19 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold holds steady as…",
+              "Driven by: Oil Futures Rise as Attacks… (shares: futures, oil, prices); Global oil prices jump as… (shares: oil, prices)",
+              "Leads to: Gold (moves the market); Will the Bank of Canada… (shares: expected, rate)"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n16",
+          "label": "Israeli PM pledges massive…",
+          "type": "event",
+          "domain": "Finance & Banking",
+          "region": "Other",
+          "detail": "16 stories across Finance & Banking, Geopolitics & Diplomacy, Wars & Conflicts. Latest: Israeli forces raid school, detain students in occupied West Bank",
+          "sources": [
+            {
+              "title": "Israeli forces raid school, detain students in occupied West Bank",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss"
+            },
+            {
+              "title": "Türkiye Warns of Possible Israeli Military Operation in Syria",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc1JYZG9jbWg4dE5WYzczS1N1OUx5OW85NmJTMkhtQjRDUjgyTW0zZHpBREt5VU81eEdYanlWY2ltdE02SkFzNTk1c3RaU2lxbFhKZVRtdktRUS0wNUxRSEhYNXJSRVJYZWEyWjdtcGtTanJMOWwtbWZkNVUyUzhnQ1dpd1YtRkViYlN1V3kyU3pNMlBObGlZV3RNQ3Zqc0pXUm1UTl8tWU14QQ?oc=5"
+            },
+            {
+              "title": "\"Jewish Terrorism\": Gadi Eisenkot Slams West Bank Attacks By Israeli Settlers",
+              "link": "https://www.ndtv.com/world-news/jewish-terrorism-gadi-eisenkot-slams-west-bank-attacks-by-israeli-settlers-12362681#publisher=newsstand"
+            }
+          ],
+          "thread": {
+            "id": 9,
+            "stories": 16,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 33,
+            "last7": 1,
+            "prev7": 1,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 1 stories in the last week vs 1 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 1,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n17",
+          "label": "US interest rates held…",
+          "type": "event",
+          "domain": "AI & ML",
+          "region": "US",
+          "detail": "15 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+          "sources": [
+            {
+              "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+              "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html"
+            },
+            {
+              "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+              "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+            },
+            {
+              "title": "Stocks sink after Fed hikes rates and signals more are on the way",
+              "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 403,
+            "stories": 15,
+            "days": 49,
+            "first_seen": "2026-10-29"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 67,
+            "last7": 5,
+            "prev7": 14,
+            "trend": "cooling",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "The Federal Reserve hikes interest rates more aggressively than anticipated.",
+                "then": "Global stock markets, particularly in the tech sector, could experience a significant downturn, impacting Canadian markets and potentially leading to a contraction in venture capital funding.",
+                "status": "partly",
+                "created": "2026-12-08",
+                "evidence": "Headlines mention 'Interest Rates in 2027: Fed and ECB Turn Hawkish as Bank of England Surprises Markets' and 'Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared', suggesting a hawkish turn but also a positive market reaction, not a significant downturn."
+              },
+              {
+                "if": "Federal Reserve signals more than three rate hikes",
+                "then": "Significant upward pressure on global interest rates, potentially triggering a sharper economic slowdown and increased market volatility.",
+                "status": "partly",
+                "created": "2026-11-30",
+                "evidence": "Headlines indicate the Federal Reserve is expected to hike interest rates, but do not specify if it signals more than three hikes or discuss upward pressure on global interest rates."
+              },
+              {
+                "if": "Continued political pressure on the US Federal Reserve regarding interest rates.",
+                "then": "Increased market volatility and a potential shift in Fed policy that could impact global inflation and growth trajectories.",
+                "status": "unclear",
+                "created": "2026-11-21",
+                "evidence": "Headlines mention the Federal Reserve expected to hike interest rates, but not continued political pressure on the Fed or specific market volatility linked to such pressure."
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "Cooling off: 5 stories in the last week vs 14 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 12,
+            "size": "big",
+            "sure": "low",
+            "when": "days",
+            "top5": 5
+          },
+          "card": {
+            "so_what": "",
+            "headline": "15 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: The Fed is rethinking how it signals interest rates. What could…",
+            "points": [
+              "15 stories across AI & ML, Commodities & Prices, Finance & Banking. Latest: The Fed is rethinking how it signals…",
+              "Leads to: Federal Reserve Interest… (shares: higher, inflation,…); Explained: Why US Fed… (shares: december, fed,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n19",
+          "label": "Explained: Why US Fed…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "India",
+          "detail": "15 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+          "sources": [
+            {
+              "title": "Gold price prediction: How Fed rate hike will affect gold rates in India? Impact on yellow metal decoded here",
+              "link": "https://www.livemint.com/market/commodities/gold-price-prediction-how-fed-rate-hike-will-affect-gold-rates-in-india-impact-on-yellow-metal-decoded-here-11796555110164.html"
+            },
+            {
+              "title": "Federal Reserve: A December Rate Hike Looks Almost Certain. Here's How I'm Investing Through It.",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPS0RIXzRiTTBMNlhNUG1Jd1ZNMkkxQUZfZWVRLWpRTWZ0T0RoakNGZUx2eGc4SlRZVi04cVNpSVRJYkNTVzA3MVl1TUdvbldCa1RQVVZ6b2ZWQnFhWlFZa0lqclFkMW5RNFVEMmxHeVAyV1pjVG9HNTBBZGtNUktJSUpQWW42VnRRdVhSdExuMGZYT0dFTUExbEJlem5KdkUzUTkyRGlMelRJZ0t0SXdVUHVxQVlhNXR2dm5LbVJlUndKc3NZOUZQVVlCR1M1VUk?oc=5"
+            },
+            {
+              "title": "Inflation Eases to 3.4%, Easing Rate Hike Bets",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORjI2RnU5SDd1SzdVX1BCQTdmT1V5bGdVdnVaVEFoOW1xcElTak9SSFd5bFlqVjQyWk9YUlFlQUYtdWhUZ0Vfbm9BT241MjR3TENjanNWaFNuNEljSk1kcjNjSkF1ZS1lVEhKNjhMU0h0blhsbXVsMExIRGpTTnR1Y0lGNlBfczNMVjM4QnIxanY3dXM?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 352,
+            "stories": 15,
+            "days": 51,
+            "first_seen": "2026-10-28"
+          },
+          "history": {
+            "days_running": 56,
+            "stories": 299,
+            "last7": 25,
+            "prev7": 43,
+            "trend": "cooling",
+            "first_seen": "2026-10-23",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Cooling off: 25 stories in the last week vs 43 the week before (first seen 56 days ago)."
+          },
+          "impact": {
+            "score": 14,
+            "size": "big",
+            "sure": "low",
+            "when": "days",
+            "top5": 2
+          },
+          "card": {
+            "so_what": "Explained: Why US Fed… hurts Gold",
+            "headline": "15 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold price prediction: How Fed rate hike will…",
+            "points": [
+              "15 stories across Commodities & Prices, Finance & Banking, Stock Markets & Trading. Latest: Gold price prediction: How…",
+              "Driven by: Federal Reserve Interest… (shares: federal, inflation, rate); US interest rates held… (shares: december,…",
+              "Leads to: Gold (moves the market)"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n20",
+          "label": "Iran says four tankers on…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "14 stories across Commodities & Prices, Wars & Conflicts. Latest: Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
+          "sources": [
+            {
+              "title": "Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
+              "link": "https://www.ndtv.com/world-news/four-tankers-catch-fire-in-strait-of-hormuz-iran-blames-naval-mines-12461929#publisher=newsstand"
+            },
+            {
+              "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+              "link": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
+            },
+            {
+              "title": "Iran declares Strait of Hormuz will remain under its control ‘forever’",
+              "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss"
+            }
+          ],
+          "thread": {
+            "id": 386,
+            "stories": 14,
+            "days": 50,
+            "first_seen": "2026-10-29"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 82,
+            "last7": 9,
+            "prev7": 3,
+            "trend": "heating",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Heating up: 9 stories in the last week vs 3 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 6,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "14 stories across Commodities & Prices, Wars & Conflicts. Latest: Four Tankers Catch Fire In Strait Of Hormuz, Iran Blames Naval Mines",
+            "points": [
+              "14 stories across Commodities & Prices, Wars & Conflicts. Latest: Four Tankers Catch Fire In Strait Of Hormuz, Iran…",
+              "Driven by: Oil Prices Could Top $150… (shares: iran, oil, prices); Oil Futures Rise as Attacks… (shares: iran, oil,…",
+              "Leads to: Houthis Claim They Targeted… (shares: oil, prices, yemen)"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n21",
+          "label": "Oil Futures Rise as Attacks…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "12 stories across Commodities & Prices, Geopolitics & Diplomacy. Latest: Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+          "sources": [
+            {
+              "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+              "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+            },
+            {
+              "title": "Oil prices CLIMB as Iran's tanker attacks fuel market uncertainty",
+              "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HOHBmNFJwcTBHclZzUEpTUVprc3cyMkpYLTJQdnB5cFVjTGprRldiZmlqQ2JqLUVTdUhfSVdLd19MTG11R3lrem0xWXFxZ0MwY3BleHBQeE1NTVU?oc=5"
+            },
+            {
+              "title": "Oil Prices Rise More Than 3% After Surprise US Crude Draw, Tanker Attacks",
+              "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc1VoeWZCUUlWTmNFYkFWTjQ1NGNkTDB1RjRoMERtQ3FITHFJS2F4ZXJ6QkpmRGpPbW1BZVFpa2ZoWEVjd0FXUEtnLWM3ejlRdGNmRXF6V3FWSHJxUTVoazVJbmZHZVplM3RSa3FTc092WGlMNkF5UkUtRjRLdGdjVmN4VQ?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 128,
+            "stories": 12,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 246,
+            "last7": 21,
+            "prev7": 15,
+            "trend": "heating",
+            "first_seen": "2026-10-24",
+            "past_predictions": [
+              {
+                "if": "Continued escalation of tanker attacks in the Middle East.",
+                "then": "Significant disruption to global oil supply, leading to sustained high oil prices and potential economic slowdown.",
+                "status": "open",
+                "created": "2026-12-17",
+                "evidence": ""
+              },
+              {
+                "if": "Houthi attacks on Saudi infrastructure continue and escalate",
+                "then": "Increased risk of broader regional conflict, potentially drawing in more regional and international actors, and impacting global oil supply and prices.",
+                "status": "partly",
+                "created": "2026-11-29",
+                "evidence": "Houthi attacks on Saudi infrastructure are reported, including a drone hitting a gas facility and a missile hitting a tower, but no direct military intervention by Saudi Arabia or allies beyond defensive measures is mentioned."
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "Heating up: 21 stories in the last week vs 15 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 8,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "12 stories across Commodities & Prices, Geopolitics & Diplomacy. Latest: Oil prices surge 3% as Iran escalates attacks on Middle East…",
+            "points": [
+              "12 stories across Commodities & Prices, Geopolitics & Diplomacy. Latest: Oil prices surge 3% as Iran escalates attacks…",
+              "Driven by: Global oil prices jump as… (shares: oil, prices)",
+              "Leads to: Houthis Claim They Targeted… (shares: arabia, oil, prices); Oil Prices Could Top $150… (shares: iran, oil,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n22",
+          "label": "Fed's Musalem and Logan…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "US",
+          "detail": "12 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+          "sources": [
+            {
+              "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
+              "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories"
+            },
+            {
+              "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+              "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html"
+            },
+            {
+              "title": "Fed, Bank of Canada set for year-end rate hikes to tackle inflation",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEFkOHNlWDhtS2o3dDhHQ0lEYlJtMFEyQ1dMcTdxMTZ4QmlYa25MZE5lc3JsQzNsQmtSQzJaZWc2Q2tsVjhXaEJjbC02dkN1Nm41c2Z0akwxSmgyOHRWdlpnNUJYbFVqbkNxeWdGLW5Dcm12dzlVNUhmS1lpMW51X2pfTjRkR0l4NXM5WTRsSHEwMzJvVFpFWjR3?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 445,
+            "stories": 12,
+            "days": 49,
+            "first_seen": "2026-10-30"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 197,
+            "last7": 15,
+            "prev7": 14,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 15 stories in the last week vs 14 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 15,
+            "size": "big",
+            "sure": "low",
+            "when": "days",
+            "top5": 1
+          },
+          "card": {
+            "so_what": "",
+            "headline": "12 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: The Iran war is costing American families $2,340 each.…",
+            "points": [
+              "12 stories across Commodities & Prices, Finance & Banking, Wars & Conflicts. Latest: The Iran war is costing American…",
+              "Driven by: Will the Bank of Canada… (shares: bank, inflation,…); Federal Reserve Interest… (shares: inflation,…",
+              "Leads to: Explained: Why US Fed… (shares: cpi, fed, hot)"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n23",
+          "label": "Houthis Claim They Targeted…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Other",
+          "detail": "12 stories across Commodities & Prices, Wars & Conflicts. Latest: A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "sources": [
+            {
+              "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+              "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+            },
+            {
+              "title": "Saudi intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+              "link": "https://www.thehindu.com/news/international/saudi-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites/article71755751.ece"
+            },
+            {
+              "title": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+              "link": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations?traffic_source=rss"
+            }
+          ],
+          "thread": {
+            "id": 56,
+            "stories": 12,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 105,
+            "last7": 9,
+            "prev7": 9,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 9 stories in the last week vs 9 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 7,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "12 stories across Commodities & Prices, Wars & Conflicts. Latest: A skyscraper in Saudi Arabia's capital is hit in attack claimed by…",
+            "points": [
+              "12 stories across Commodities & Prices, Wars & Conflicts. Latest: A skyscraper in Saudi Arabia's capital is hit in…",
+              "Driven by: Oil Futures Rise as Attacks… (shares: arabia, oil, prices); Iran says four tankers on… (shares: oil, prices,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n25",
+          "label": "India aims to quadruple…",
+          "type": "event",
+          "domain": "Finance & Banking",
+          "region": "India",
+          "detail": "11 stories across Finance & Banking, Geopolitics & Diplomacy. Latest: PM Modi to visit Canada on December 11-12 to seal trade deal",
+          "sources": [
+            {
+              "title": "PM Modi to visit Canada on December 11-12 to seal trade deal",
+              "link": "https://www.thehindu.com/news/national/pm-modi-to-visit-canada-on-december-11-12-to-seal-trade-deal/article71778692.ece"
+            },
+            {
+              "title": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
+              "link": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
+            },
+            {
+              "title": "\"India- US Trade Deal Close To Culmination\": Minister Piyush Goyal",
+              "link": "https://www.ndtv.com/india-news/india-us-trade-deal-close-to-culmination-union-commerce-and-industry-minister-piyush-goyal-india-us-trade-relations-12383489#publisher=newsstand"
+            }
+          ],
+          "thread": {
+            "id": 140,
+            "stories": 11,
+            "days": 54,
+            "first_seen": "2026-10-25"
+          },
+          "history": {
+            "days_running": 54,
+            "stories": 90,
+            "last7": 11,
+            "prev7": 9,
+            "trend": "steady",
+            "first_seen": "2026-10-25",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 11 stories in the last week vs 9 the week before (first seen 54 days ago)."
+          },
+          "impact": {
+            "score": 3,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n26",
+          "label": "UAE's Ras Al Khaimah Shuts…",
+          "type": "event",
+          "domain": "Commodities & Prices",
+          "region": "Global",
+          "detail": "10 stories across Commodities & Prices, Wars & Conflicts. Latest: Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+          "sources": [
+            {
+              "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+              "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+            },
+            {
+              "title": "All 12 Indian seafarers safe after oil tanker sustains damage near Iraq: Sonowal",
+              "link": "https://www.thehindu.com/news/national/all-12-indian-seafarers-safe-after-oil-tanker-sustains-damage-near-iraq-sonowal/article71824017.ece"
+            },
+            {
+              "title": "Indian tanker carrying 33 seafarers targeted in projectile attack off UAE, all crew safe",
+              "link": "https://www.thehindu.com/news/international/two-tankers-catch-fire-off-uae-after-attacks-maritime-agencies/article71780485.ece"
+            }
+          ],
+          "thread": {
+            "id": 83,
+            "stories": 10,
+            "days": 55,
+            "first_seen": "2026-10-24"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 206,
+            "last7": 18,
+            "prev7": 16,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 18 stories in the last week vs 16 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 1,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n28",
+          "label": "Trump to remove Rwanda and…",
+          "type": "event",
+          "domain": "Finance & Banking",
+          "region": "Global",
+          "detail": "10 stories across Finance & Banking, Geopolitics & Diplomacy. Latest: Can Trump's tariffs fast-track India-US trade deal? Jefferies decodes — KEI, Welspun, Cipla, SRF, other stocks to watch",
+          "sources": [
+            {
+              "title": "Can Trump's tariffs fast-track India-US trade deal? Jefferies decodes — KEI, Welspun, Cipla, SRF, other stocks to watch",
+              "link": "https://www.livemint.com/market/stock-market-news/can-trumps-tariffs-fast-track-india-us-trade-deal-jefferies-decodes-kei-welspun-cipla-srf-other-stocks-to-watch-11795689679046.html"
+            },
+            {
+              "title": "Mark Carney brings Trump impersonator onstage to joke about U.S.-Canada ties",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRlhjbzQtT0pSVFBZbUxHZ0FlTVRocFpoNmdoX2NaeW92bmw4TGdqb0pITnlST2hjeFBSTG9Wa044V19mWjJVYjM4bkJTQzJVdzlXWldvUGlGTG5oSkdXN0duSGxSR1AzdTdNbVJSczgyYUpCdlBydzlkOWxjWmd3Q3M4MVNZcDVqZlRkV2lqUjB6bE5fQy1ib2tvdm0tUC1Zd1gzMDJDZVJrTzJseVItc19GSnJTM25qUkxnTg?oc=5"
+            },
+            {
+              "title": "‘We are close,’ to deal with Canada, Trump’s trade representative says",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUs0YzFRajVRX1I2S0dUc0RaV3c4bHN5WEpYbjFWWXZrX2pyaVIzak40Ml9RZXB6NWEzNnZldy1jYUFZaVJLTklLaXItNHJ6SGZWRHMtcDhyTjZVSHZ0NTU3MGhIQjJvM01kajVBbmFFM2s5dG1XVGJsLUFySS1CSnAxUzQ?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 600,
+            "stories": 10,
+            "days": 46,
+            "first_seen": "2026-11-02"
+          },
+          "history": {
+            "days_running": 55,
+            "stories": 132,
+            "last7": 15,
+            "prev7": 13,
+            "trend": "steady",
+            "first_seen": "2026-10-24",
+            "past_predictions": [],
+            "hit_rate": null,
+            "note": "Steady: 15 stories in the last week vs 13 the week before (first seen 55 days ago)."
+          },
+          "impact": {
+            "score": 3,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n29",
+          "label": "Bank of Canada to raise…",
+          "type": "event",
+          "domain": "Finance & Banking",
+          "region": "Canada",
+          "detail": "9 stories across Finance & Banking, Technology & Semiconductors. Latest: What would it take for the Bank of Canada to cut rates again?",
+          "sources": [
+            {
+              "title": "What would it take for the Bank of Canada to cut rates again?",
+              "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR1lVaS0zOXVEM2dQYTNSemJWY1N5dzNoRV96QmVYUVZzcmZQOVVnVUxXTlJqSkFjamJic1laRUxONFJrcXh2S00yMDdoTkEzMnhwMUx2R3doT2RIdE52aXdqanJkT0J3aG1CcEc5Y19ZRnBWWUNUeERLSmhBNEo3UkhtTXFWTzhmNjB3MXhVaTFlaTU2cUYzMHJvTVBqbTBxN2V2c3RvS2pUTGxn?oc=5"
+            },
+            {
+              "title": "Desjardins sees fixed rates easing while Bank of Canada stands pat",
+              "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRkpTTGxFYU9YUHgzYjBnbV92OWlqdG1ZUFk4enNzT004U1NiQjllVENyQVhYWFJMbzNMUHdTNk9YOVY0WWpnXy1pZEdyMTZVOHB5S0JnVWlPR195ZVBBM1lCZ2MydnJ5U0dMR2E4a3FqbzJkU3k5bmRrTUJNaHNVeTdsRzdCcVBBRnBmQVZYV1dFcGhveU5PQjhDRzh0U2xqZkVMY1RoNWpvWUdOSUVVd25JWU5EUlVNYVVVak1SckJ0RXhkX2xXOUZ5SzJUUQ?oc=5"
+            },
+            {
+              "title": "The Fed will not raise interest rates by 50 basis points – Goldman Sachs’s Robin Brooks",
+              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdTRhbUNmSE5ERG4ybU80OUE5Qk9BUzdaUDJIZzFReWpyblVGSXdDTjB5SnR2eENGQ0Jlejl0TFJRWTFvTHR1VDFyY3ZkWENQeEpROFlGcHVFZHF5aGUtTTVmTnE4Z3lPYU5DZExtTUJvRUNOc1o0NHFlT2todGhPYlJEM0JRa0VSSVBpT0VKSUR3NTZlSThOTEJJSER4UGVoR1ZxQnc4ZFRrR1VzdUo0Q0h1N0laSHdWRVZ4QkdsbGRPRF94cjlZaWE5V0dIVjY2amZPSnU2Sm5RN01OYlZJZ1N3?oc=5"
+            }
+          ],
+          "thread": {
+            "id": 1,
+            "stories": 9,
+            "days": 56,
+            "first_seen": "2026-10-23"
+          },
+          "history": {
+            "days_running": 56,
+            "stories": 62,
+            "last7": 4,
+            "prev7": 6,
+            "trend": "cooling",
+            "first_seen": "2026-10-23",
+            "past_predictions": [
+              {
+                "if": "Bank of Canada proceeds with a December rate hike",
+                "then": "Increased pressure on the Canadian economy, potentially leading to a slowdown in consumer spending and a cooling housing market.",
+                "status": "partly",
+                "created": "2026-11-30",
+                "evidence": "Headlines mention the Bank of Canada is hiking, but do not detail the impact on the Canadian economy, consumer spending, or housing market."
+              },
+              {
+                "if": "The Bank of Canada's warnings about broadening inflation lead to aggressive interest rate hikes.",
+                "then": "This could dampen consumer spending and business investment in Canada, potentially leading to slower economic growth or a recession.",
+                "status": "happened",
+                "created": "2026-11-24",
+                "evidence": "Fed, Bank of Canada set for year-end rate hikes to tackle inflation"
+              },
+              {
+                "if": "China's Central Bank continues to tweak Forex Reserve Rules to steady the Yuan.",
+                "then": "This could lead to increased volatility in currency markets and potentially impact trade dynamics between China and its major trading partners, including the US and Canada.",
+                "status": "unclear",
+                "created": "2026-11-13",
+                "evidence": "Headlines mention China's stock exchanges and market outlook, but not specific Forex Reserve Rule tweaks or their impact on the Yuan."
+              }
+            ],
+            "hit_rate": 0.667,
+            "note": "Cooling off: 4 stories in the last week vs 6 the week before (first seen 56 days ago)."
+          },
+          "impact": {
+            "score": 5,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          },
+          "card": {
+            "so_what": "",
+            "headline": "9 stories across Finance & Banking, Technology & Semiconductors. Latest: What would it take for the Bank of Canada to cut rates again?",
+            "points": [
+              "9 stories across Finance & Banking, Technology & Semiconductors. Latest: What would it take for the Bank of Canada to…",
+              "Leads to: Stock Market Outlook Today,… (shares: 2026, october, stocks); Fed's Musalem and Logan… (shares: bank, fed,…"
+            ],
+            "for_you": {},
+            "currency": {},
+            "predictions": [],
+            "against": [],
+            "pattern": "",
+            "light": true
+          }
+        },
+        {
+          "id": "n31",
+          "label": "S&P 500",
+          "type": "index",
+          "domain": "",
+          "direction": "up",
+          "detail": "S&P 500 moved ▲ +1.46% to 7,301.33.",
+          "market": {
+            "label": "S&P 500",
+            "price": "7,301.33",
+            "change": "▲ +1.46%",
+            "change_pct": 1.4552691676984775
+          },
+          "history": {
+            "days_running": null,
+            "stories": 0,
+            "last7": 0,
+            "prev7": 0,
+            "trend": "unknown",
+            "first_seen": null,
+            "past_predictions": [
+              {
+                "if": "Canada-US trade talks produce sectoral agreement on autos/lumber before US midterms",
+                "then": "TSX outperforms S&P 500 into year-end; CAD recovers toward 1.35; ConocoPhillips layoffs partially reversed",
+                "status": "unclear",
+                "created": "2026-10-26",
+                "evidence": "Headlines do not mention Canada-US trade talks, sectoral agreements, TSX performance, CAD, or ConocoPhillips layoffs."
+              }
+            ],
+            "hit_rate": null,
+            "note": "No earlier coverage of this found in the saved history."
+          },
+          "impact": {
+            "score": 8,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n32",
+          "label": "Nasdaq",
+          "type": "index",
+          "domain": "",
+          "direction": "up",
+          "detail": "Nasdaq moved ▲ +1.92% to 24,888.18.",
+          "market": {
+            "label": "Nasdaq",
+            "price": "24,888.18",
+            "change": "▲ +1.92%",
+            "change_pct": 1.9164490945148795
+          },
+          "history": {
+            "days_running": null,
+            "stories": 0,
+            "last7": 0,
+            "prev7": 0,
+            "trend": "unknown",
+            "first_seen": null,
+            "past_predictions": [
+              {
+                "if": "The Trump administration formally names Nvidia a U.S. AI 'national champion' despite export curbs and leadership drama",
+                "then": "Semiconductor equities could rebound sharply, reversing recent Nasdaq losses driven by the tech sell-off.",
+                "status": "partly",
+                "created": "2026-11-16",
+                "evidence": "Jensen Huang's Nvidia return shows the U.S.-China AI race is about more than chips; Trump reportedly says pardoning Jensen Huang is ‘an option’"
+              },
+              {
+                "if": "Anthropic IPO prices above $30B valuation in next 2 weeks",
+                "then": "Triggers wave of AI startup IPO filings and SPAC reactivations, lifting Nasdaq 5-7%",
+                "status": "partly",
+                "created": "2026-10-26",
+                "evidence": "Headlines mention 'AI backlash could threaten Anthropic IPO timing, potential investors say' and 'Tech stocks log worst day since 2020 as carnage comes to the AI trade', but do not mention IPO filings or SPAC reactivations."
+              }
+            ],
+            "hit_rate": 0.5,
+            "note": "No earlier coverage of this found in the saved history."
+          },
+          "impact": {
+            "score": 7,
+            "size": "small",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        },
+        {
+          "id": "n33",
+          "label": "Gold",
+          "type": "index",
+          "domain": "",
+          "direction": "down",
+          "detail": "Gold moved ▼ -1.70% to 3,671.20.",
+          "market": {
+            "label": "Gold",
+            "price": "3,671.20",
+            "change": "▼ -1.70%",
+            "change_pct": -1.6976408718041496
+          },
+          "history": {
+            "days_running": null,
+            "stories": 0,
+            "last7": 0,
+            "prev7": 0,
+            "trend": "unknown",
+            "first_seen": null,
+            "past_predictions": [
+              {
+                "if": "Saudi-Iran de-escalation holds and Hormuz diplomacy progresses",
+                "then": "WTI sustains sub-$100, easing global CPI prints; EM central banks (India, Brazil) gain cutting room; gold consolidates above $4,000",
+                "status": "did_not_happen",
+                "created": "2026-10-26",
+                "evidence": "Headlines indicate oil prices are falling and Trump rules out fresh Iran attacks, suggesting de-escalation, contrary to the prediction."
+              },
+              {
+                "if": "Israel-Iran conflict escalates beyond current strikes before US midterms",
+                "then": "Oil spikes above $120, gold breaks $4,100, global risk-off hits Indian equities hardest among EMs",
+                "status": "did_not_happen",
+                "created": "2026-10-26",
+                "evidence": "Headlines indicate oil prices are falling and Trump rules out fresh Iran attacks, suggesting de-escalation, contrary to the prediction of escalation."
+              }
+            ],
+            "hit_rate": 0.0,
+            "note": "No earlier coverage of this found in the saved history."
+          },
+          "impact": {
+            "score": 8,
+            "size": "medium",
+            "sure": "low",
+            "when": "days",
+            "top5": 0
+          }
+        }
+      ],
+      "edges": [
+        {
+          "from": "n1",
+          "to": "n8",
+          "label": "shares: ceo, huang, jensen",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n2",
+          "to": "n11",
+          "label": "shares: nifty, points, rally",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n3",
+          "to": "n22",
+          "label": "shares: bank, inflation,…",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n6",
+          "label": "shares: crude, diplomatic, oil",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n6",
+          "to": "n11",
+          "label": "shares: crude, day, oil",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n17",
+          "to": "n10",
+          "label": "shares: higher, inflation,…",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n10",
+          "to": "n19",
+          "label": "shares: federal, inflation, rate",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n10",
+          "to": "n22",
+          "label": "shares: inflation, interest,…",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n17",
+          "to": "n19",
+          "label": "shares: december, fed, inflation",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n17",
+          "to": "n22",
+          "label": "shares: fed, hikes, inflation",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n22",
+          "to": "n19",
+          "label": "shares: cpi, fed, hot",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n21",
+          "to": "n23",
+          "label": "shares: arabia, oil, prices",
+          "strength": 3,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n29",
+          "to": "n2",
+          "label": "shares: 2026, october, stocks",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n10",
+          "to": "n3",
+          "label": "shares: inflation, interest,…",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n3",
+          "to": "n19",
+          "label": "shares: hike, inflation, rate",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n11",
+          "label": "shares: crude, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n6",
+          "label": "shares: fall, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n9",
+          "label": "shares: street, wall, week",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n6",
+          "to": "n12",
+          "label": "shares: iran, oil, war",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n6",
+          "to": "n20",
+          "label": "shares: iran, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n21",
+          "to": "n6",
+          "label": "shares: iran, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n12",
+          "to": "n7",
+          "label": "shares: deal, iran, trump",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n9",
+          "to": "n10",
+          "label": "shares: decision, rate, week",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n9",
+          "to": "n19",
+          "label": "shares: fed, hike, rate",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n21",
+          "to": "n14",
+          "label": "shares: futures, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n21",
+          "to": "n20",
+          "label": "shares: iran, oil, prices",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n20",
+          "to": "n23",
+          "label": "shares: oil, prices, yemen",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n26",
+          "to": "n20",
+          "label": "shares: hormuz, oil, strait",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n29",
+          "to": "n22",
+          "label": "shares: bank, fed, october",
+          "strength": 2,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n31",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "up"
+        },
+        {
+          "from": "n9",
+          "to": "n31",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "up"
+        },
+        {
+          "from": "n28",
+          "to": "n31",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "up"
+        },
+        {
+          "from": "n9",
+          "to": "n32",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "up"
+        },
+        {
+          "from": "n28",
+          "to": "n32",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "up"
+        },
+        {
+          "from": "n13",
+          "to": "n33",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "down"
+        },
+        {
+          "from": "n14",
+          "to": "n33",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "down"
+        },
+        {
+          "from": "n19",
+          "to": "n33",
+          "label": "moves the market",
+          "strength": 2,
+          "status": "predicted",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "down"
+        },
+        {
+          "from": "n2",
+          "to": "n9",
+          "label": "shares: key, stock",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n9",
+          "to": "n3",
+          "label": "shares: hike, rate",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n14",
+          "to": "n3",
+          "label": "shares: expected, rate",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n17",
+          "to": "n3",
+          "label": "shares: inflation, interest",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n3",
+          "to": "n25",
+          "label": "shares: canada, india",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n29",
+          "to": "n3",
+          "label": "shares: bank, canada",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n5",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n14",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n20",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n21",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n4",
+          "to": "n23",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n11",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n13",
+          "to": "n5",
+          "label": "shares: fall, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n14",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n20",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n21",
+          "to": "n5",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n5",
+          "to": "n23",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n13",
+          "to": "n6",
+          "label": "shares: fall, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n6",
+          "to": "n14",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n6",
+          "to": "n23",
+          "label": "shares: oil, prices",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n16",
+          "to": "n7",
+          "label": "shares: attack, military",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n7",
+          "to": "n28",
+          "label": "shares: deal, trump",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        },
+        {
+          "from": "n9",
+          "to": "n8",
+          "label": "shares: nvidia, stock",
+          "strength": 1,
+          "status": "reported",
+          "confidence": "low",
+          "order": 1,
+          "kind": "causal",
+          "effect": "mixed"
+        }
+      ],
+      "market": [
+        {
+          "label": "S&P 500",
+          "price": "7,301.33",
+          "change": "▲ +1.46%",
+          "change_pct": 1.4552691676984775
+        },
+        {
+          "label": "Nasdaq",
+          "price": "24,888.18",
+          "change": "▲ +1.92%",
+          "change_pct": 1.9164490945148795
+        },
+        {
+          "label": "Nifty 50",
+          "price": "25,728.55",
+          "change": "▲ +0.24%",
+          "change_pct": 0.24097676418328123
+        },
+        {
+          "label": "TSX",
+          "price": "34,779.31",
+          "change": "▲ +0.72%",
+          "change_pct": 0.7217135954521497
+        },
+        {
+          "label": "USD/INR",
+          "price": "92.295",
+          "change": "▲ +0.22%",
+          "change_pct": 0.21694986920001358
+        },
+        {
+          "label": "USD/CAD",
+          "price": "1.4418",
+          "change": "▼ -0.43%",
+          "change_pct": -0.43367382335690013
+        },
+        {
+          "label": "US Dollar Index",
+          "price": "106.42",
+          "change": "▲ +0.34%",
+          "change_pct": 0.3441743873067657
+        },
+        {
+          "label": "Gold",
+          "price": "3,671.20",
+          "change": "▼ -1.70%",
+          "change_pct": -1.6976408718041496
+        },
+        {
+          "label": "WTI Crude",
+          "price": "81.01",
+          "change": "▼ -0.61%",
+          "change_pct": -0.6134242707965986
+        },
+        {
+          "label": "BTC",
+          "price": "45,527",
+          "change": "▼ -0.82%",
+          "change_pct": -0.8216108539078955
+        }
+      ]
+    },
+    "source": "threads"
+  },
+  "patterns": {
+    "heating": [
+      {
+        "term": "chips",
+        "thread_id": 996,
+        "delta": 6.4,
+        "domains": [
+          "Technology & Semiconductors"
+        ]
+      },
+      {
+        "term": "israeli",
+        "thread_id": 9,
+        "delta": 6.0,
+        "domains": [
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "nvidia",
+        "thread_id": 390,
+        "delta": 5.4,
+        "domains": [
+          "Stock Markets & Trading",
+          "Technology & Semiconductors"
+        ]
+      },
+      {
+        "term": "attacks",
+        "thread_id": 128,
+        "delta": 5.4,
+        "domains": [
+          "Commodities & Prices",
+          "Geopolitics & Diplomacy",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "risk",
+        "thread_id": 734,
+        "delta": 5.4,
+        "domains": [
+          "AI & ML",
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Stock Markets & Trading",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "oil",
+        "thread_id": 3,
+        "delta": 5.2,
+        "domains": [
+          "Commodities & Prices",
+          "Stock Markets & Trading",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "2027",
+        "thread_id": 972,
+        "delta": 5.0,
+        "domains": [
+          "AI & ML",
+          "Finance & Banking",
+          "Stock Markets & Trading",
+          "Technology & Semiconductors"
+        ]
+      },
+      {
+        "term": "market",
+        "thread_id": 154,
+        "delta": 5.0,
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Stock Markets & Trading"
+        ]
+      }
+    ],
+    "cooling": [
+      {
+        "term": "launch",
+        "thread_id": 769,
+        "delta": -4.8,
+        "domains": [
+          "AI & ML",
+          "Stock Markets & Trading",
+          "Technology & Semiconductors"
+        ]
+      },
+      {
+        "term": "deal",
+        "thread_id": 42,
+        "delta": -3.6,
+        "domains": [
+          "Commodities & Prices",
+          "Geopolitics & Diplomacy",
+          "Technology & Semiconductors"
+        ]
+      },
+      {
+        "term": "time",
+        "thread_id": 74,
+        "delta": -3.6,
+        "domains": [
+          "AI & ML",
+          "Finance & Banking",
+          "Geopolitics & Diplomacy",
+          "Stock Markets & Trading",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "rates",
+        "thread_id": 130,
+        "delta": -3.4,
+        "domains": [
+          "Finance & Banking",
+          "Stock Markets & Trading"
+        ]
+      },
+      {
+        "term": "since",
+        "thread_id": 655,
+        "delta": -3.2,
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Geopolitics & Diplomacy",
+          "Stock Markets & Trading",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "interest",
+        "thread_id": 292,
+        "delta": -3.2,
+        "domains": [
+          "Finance & Banking"
+        ]
+      },
+      {
+        "term": "state",
+        "thread_id": 259,
+        "delta": -3.0,
+        "domains": [
+          "AI & ML",
+          "Finance & Banking",
+          "Geopolitics & Diplomacy",
+          "Wars & Conflicts"
+        ]
+      },
+      {
+        "term": "traders",
+        "thread_id": 265,
+        "delta": -3.0,
+        "domains": [
+          "Commodities & Prices",
+          "Stock Markets & Trading",
+          "Wars & Conflicts"
+        ]
+      }
+    ],
+    "cross_domain": [
+      {
+        "thread_id": 623,
+        "title": "Gold, Silver Prices Fall Ahead Of Dhanteras: Should You Buy Now Or Wait?",
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Stock Markets & Trading",
+          "Technology & Semiconductors"
+        ],
+        "last_seen": "2026-12-18T12:12:58-05:00"
+      },
+      {
+        "thread_id": 403,
+        "title": "US interest rates held steady and economy grows - what it means for you",
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Stock Markets & Trading"
+        ],
+        "last_seen": "2026-12-18T12:11:02-05:00"
+      },
+      {
+        "thread_id": 83,
+        "title": "UAE's Ras Al Khaimah Shuts All Beaches After Oil Spill In Neighbouring Cities",
+        "domains": [
+          "Commodities & Prices",
+          "Wars & Conflicts"
+        ],
+        "last_seen": "2026-12-18T11:57:46-05:00"
+      },
+      {
+        "thread_id": 348,
+        "title": "Google launches Gemini 4 Carbon with a focus on cybersecurity",
+        "domains": [
+          "AI & ML",
+          "Technology & Semiconductors"
+        ],
+        "last_seen": "2026-12-18T11:35:38-05:00"
+      },
+      {
+        "thread_id": 1638,
+        "title": "Action against officials who flout bank account norms: Karnataka Chief Minister D.K. Shivakumar",
+        "domains": [
+          "Finance & Banking",
+          "Wars & Conflicts"
+        ],
+        "last_seen": "2026-12-18T11:10:13-05:00"
+      },
+      {
+        "thread_id": 417,
+        "title": "Rupee rises 33 paise to close at 94.93 against US dollar",
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking",
+          "Geopolitics & Diplomacy",
+          "Stock Markets & Trading"
+        ],
+        "last_seen": "2026-12-18T06:05:49-05:00"
+      },
+      {
+        "thread_id": 715,
+        "title": "Marico among 10 stocks hitting 52-week highs; rally up to 14% in a month",
+        "domains": [
+          "Finance & Banking",
+          "Stock Markets & Trading"
+        ],
+        "last_seen": "2026-12-18T04:26:31-05:00"
+      },
+      {
+        "thread_id": 679,
+        "title": "9-Year-Old Girl Collapses In Classroom Of Delhi School, Dies",
+        "domains": [
+          "Geopolitics & Diplomacy",
+          "Wars & Conflicts"
+        ],
+        "last_seen": "2026-12-18T02:59:30-05:00"
+      },
+      {
+        "thread_id": 1608,
+        "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
+        "domains": [
+          "Commodities & Prices",
+          "Finance & Banking"
+        ],
+        "last_seen": "2026-12-17T19:00:10-05:00"
+      },
+      {
+        "thread_id": 128,
+        "title": "Oil Futures Rise as Attacks on Saudi Arabia, U.S.-Iran Risks Persist",
+        "domains": [
+          "Commodities & Prices",
+          "Geopolitics & Diplomacy"
+        ],
+        "last_seen": "2026-12-17T17:53:35-05:00"
+      }
+    ],
+    "heat": {
+      "Geopolitics & Diplomacy": {
+        "Other": {
+          "now": 0,
+          "prev": 4
+        },
+        "US": {
+          "now": 8,
+          "prev": 18
+        },
+        "Canada": {
+          "now": 8,
+          "prev": 6
+        },
+        "India": {
+          "now": 14,
+          "prev": 16
+        },
+        "China": {
+          "now": 2,
+          "prev": 6
+        },
+        "Global": {
+          "now": 5,
+          "prev": 5
+        }
+      },
+      "Commodities & Prices": {
+        "Global": {
+          "now": 23,
+          "prev": 27
+        },
+        "US": {
+          "now": 3,
+          "prev": 11
+        },
+        "India": {
+          "now": 4,
+          "prev": 9
+        },
+        "Canada": {
+          "now": 3,
+          "prev": 4
+        },
+        "Other": {
+          "now": 0,
+          "prev": 1
+        }
+      },
+      "AI & ML": {
+        "US": {
+          "now": 16,
+          "prev": 19
+        },
+        "Canada": {
+          "now": 1,
+          "prev": 2
+        },
+        "Global": {
+          "now": 14,
+          "prev": 28
+        },
+        "Other": {
+          "now": 0,
+          "prev": 3
+        },
+        "India": {
+          "now": 2,
+          "prev": 3
+        },
+        "China": {
+          "now": 3,
+          "prev": 2
+        }
+      },
+      "Finance & Banking": {
+        "US": {
+          "now": 15,
+          "prev": 15
+        },
+        "India": {
+          "now": 12,
+          "prev": 21
+        },
+        "Global": {
+          "now": 4,
+          "prev": 8
+        },
+        "Canada": {
+          "now": 5,
+          "prev": 8
+        },
+        "Other": {
+          "now": 0,
+          "prev": 2
+        },
+        "China": {
+          "now": 1,
+          "prev": 0
+        }
+      },
+      "Stock Markets & Trading": {
+        "India": {
+          "now": 19,
+          "prev": 21
+        },
+        "US": {
+          "now": 12,
+          "prev": 22
+        },
+        "Global": {
+          "now": 6,
+          "prev": 10
+        }
+      },
+      "Wars & Conflicts": {
+        "Other": {
+          "now": 7,
+          "prev": 22
+        },
+        "China": {
+          "now": 0,
+          "prev": 2
+        },
+        "Global": {
+          "now": 18,
+          "prev": 12
+        },
+        "US": {
+          "now": 7,
+          "prev": 8
+        },
+        "India": {
+          "now": 5,
+          "prev": 5
+        },
+        "Canada": {
+          "now": 1,
+          "prev": 2
+        }
+      },
+      "Technology & Semiconductors": {
+        "US": {
+          "now": 23,
+          "prev": 28
+        },
+        "China": {
+          "now": 1,
+          "prev": 6
+        },
+        "India": {
+          "now": 3,
+          "prev": 4
+        },
+        "Global": {
+          "now": 9,
+          "prev": 11
+        },
+        "Other": {
+          "now": 0,
+          "prev": 2
+        },
+        "Canada": {
+          "now": 0,
+          "prev": 2
+        }
+      }
+    }
+  },
+  "prediction_accuracy": {
+    "resolved": 70,
+    "happened": 11,
+    "partly": 49,
+    "missed": 10,
+    "hit_rate": 0.507
+  }
+}
