@@ -1,0 +1,13 @@
+# Lessons Learned
+- High confidence calls have a 56.0% hit rate (n=125)
+- Medium confidence calls have a 45.3% hit rate (n=137)
+- Low confidence calls have a 52.2% hit rate (n=23)
+- Calls on 'market' kind have a 53.0% hit rate (n=168)
+- Calls on 'currency' kind have a 47.0% hit rate (n=117)
+- Calls on WTI Crude have a 58.3% hit rate (n=24)
+- Calls on Nasdaq have a 60.7% hit rate (n=28)
+- Calls on Nifty 50 have a 36.0% hit rate (n=25)
+- Calls on USD/INR have a 50.9% hit rate (n=53)
+- Calls on USD/CAD have a 45.2% hit rate (n=42)
+- Calls on US Dollar Index have a 46.7% hit rate (n=30)
+- Calls on Gold have a 48.0% hit rate (n=25)
